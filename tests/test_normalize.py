@@ -1224,3 +1224,91 @@ def test_the_three_tokens_that_broke_the_2026_11_24_run(category_map, dispositio
         disposition_map,
         strict=True,
     )["flags"] == ["closed", "trespass_notice"]
+
+
+def test_the_three_tokens_that_broke_the_2026_12_03_run(category_map, disposition_map):
+    """Two Nature tokens and one disposition. The traceback named one.
+
+    The run died on the December token, so fixing only what the traceback printed
+    would have left the November pair to break the next two runs. None of the three is
+    a new editorial decision.
+    """
+    # GPD 26-039658 -- "Providing false ID; Hindering apprehension". "Providing False
+    # Identification" with the last word abbreviated. fold_token normalizes case,
+    # whitespace and a trailing period but cannot expand "ID", so the short form needs
+    # its own row.
+    assert set(
+        normalize.categorize(
+            "Providing false ID; Hindering apprehension", category_map, strict=True
+        )["categories"]
+    ) == {"Providing false identification", "Obstruction"}
+
+    # RUPD 26-039115 -- "Defiant Trespassing; Obstruction; Hindering Apprehension;
+    # Possession of a False ID". Possession rather than providing, already settled at
+    # "Possessing false ID": the category covers the document, not the act of handing it
+    # over. Hindering Apprehension also arrives capitalised here and lowercase in the
+    # December row above; both must fold to the same entry.
+    assert set(
+        normalize.categorize(
+            "Defiant Trespassing; Obstruction; Hindering Apprehension; "
+            "Possession of a False ID",
+            category_map,
+            strict=True,
+        )["categories"]
+    ) == {"Trespassing", "Obstruction", "Providing false identification"}
+
+    # All five spellings of the false-ID offense land on one category. Splitting them
+    # would undercount it five ways.
+    for token in (
+        "Providing False Identification",
+        "Possessing false ID",
+        "Providing false ID",
+        "Possession of a False ID",
+        "Displaying false vehicle documentation (license plate)",
+    ):
+        assert normalize.categorize(token, category_map, strict=True)["categories"] == [
+            "Providing false identification"
+        ], token
+
+    # RUPD 26-039532 CAD, 26-039573/ CSA 90285/ GEN 90382 -- "Closed; Reporting party
+    # provided with resources and citizen's complaint info.; Addressed by University
+    # Department; TRO Issued". Two outcomes fused with "and" where the convention is a
+    # semicolon. Both halves are mapped standalone, so the fused token carries BOTH
+    # flags: either one alone drops a real outcome from a domestic-violence row.
+    assert normalize.disposition_flags(
+        "Reporting party provided with resources and citizen's complaint info.",
+        disposition_map,
+        strict=True,
+    )["flags"] == ["rp_provided_resources", "rp_referred_to_complaint"]
+
+    # The fused token must agree with the two-token form Rowan uses elsewhere.
+    assert set(
+        normalize.disposition_flags(
+            "Reporting party provided resources; "
+            "Reporting party provided citizen's complaint info",
+            disposition_map,
+            strict=True,
+        )["flags"]
+    ) == set(
+        normalize.disposition_flags(
+            "Reporting party provided with resources and citizen's complaint info.",
+            disposition_map,
+            strict=True,
+        )["flags"]
+    )
+
+    # The whole cell: no audit marker, so every outcome stands.
+    assert set(
+        normalize.disposition_flags(
+            "Closed; Reporting party provided with resources and citizen's complaint "
+            "info.; Addressed by University Department; TRO Issued",
+            disposition_map,
+            strict=True,
+        )["flags"]
+    ) == {
+        "closed",
+        "rp_provided_resources",
+        "rp_referred_to_complaint",
+        "referred_university",
+        "tro_issued",
+    }

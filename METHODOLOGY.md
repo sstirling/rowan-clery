@@ -378,12 +378,12 @@ The archive's integrity rests on never mistaking a fetch failure for a deletion.
 Regenerated from the archive every run; delete `data/processed/` and it rebuilds
 identically.
 
-- **Offenses** are mapped token-by-token via `config/category_map.csv` — 292 distinct
+- **Offenses** are mapped token-by-token via `config/category_map.csv` — 294 distinct
   tokens across both publication eras, resolving to 44 canonical categories as of
-  2026-11-24. Expect both figures to climb: Rowan types these cells by hand, so new
+  2026-12-03. Expect both figures to climb: Rowan types these cells by hand, so new
   wordings arrive about monthly. An unmapped token **fails the build** rather than
   falling into a silent "Other" bucket. Dispositions work the same way through
-  `config/disposition_map.csv` (130 tokens → 31 outcome flags).
+  `config/disposition_map.csv` (131 tokens → 31 outcome flags).
 - **Token lookup ignores capitalisation and spacing.** Rowan types these cells by hand,
   so the same offense arrives as `Improper Behavior` one month and `Improper behavior`
   the next. Tokens are folded (whitespace collapsed, lowercased, trailing period
@@ -666,9 +666,17 @@ exports.
 
 Those copies come in two sets, and the split matters. `REAL_SHEETS` holds the **closed**
 months, whose row counts are final and so can be asserted exactly as golden totals.
-`CURRENT_SHEETS` holds the **month in progress**, with no pinned count because it grows
-daily. The vocabulary-coverage tests run against both, via the `live_sheets` fixture:
-Rowan only appends to the open month, so that is the one sheet where a new wording can
-first appear. While the fixtures stopped at the last closed month, the suite passed
+`CURRENT_SHEETS` holds the months **still being revised**, with no pinned count because
+they grow. The vocabulary-coverage tests run against both, via the `live_sheets`
+fixture: Rowan appends to the recent months, so those sheets are where a new wording
+first appears. While the fixtures stopped at the last closed month, the suite passed
 locally and the scheduled run was left to discover new tokens in production — which is
-how the 2026-10-09 run died on "Offensive Language".
+how the 2026-10-09 run died on "Offensive Language", and again on 2026-12-03 when the
+fixtures still stopped at October while Rowan posted a December batch.
+
+`CURRENT_SHEETS` is keyed by **fixture basename, not file id**, because Rowan recycles
+the ids: the id that served July 2026 now serves November, and the one that served
+August now serves December. `live_sheets` merges the two dicts, so keying the open
+months by id would collide with the frozen July and August entries and silently evict a
+month from the only test that stands in for the scheduled run. The same trap waits for
+whoever closes November and moves it into `REAL_SHEETS`.

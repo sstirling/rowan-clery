@@ -559,3 +559,20 @@ Possession of an illegal weapon,offense,Weapons offense,"Sentence form of ""Weap
 # scam -- a student induced to transfer money against a fraudulent check -- reported
 # three days apart.
 "Fraud, Theft",offense,Fraud|Theft,Single token naming two offenses
+#
+# Added 2026-12-03. Two Nature tokens, both another spelling of the false-ID offense,
+# from the batch Rowan posted on December 1. Neither is a new editorial decision: the
+# possession/providing question was settled at "Possessing false ID" above.
+#
+# GPD 26-039658, logged "Providing false ID; Hindering apprehension". The narrative
+# repeats the cell verbatim. This is "Providing False Identification" above with the
+# last word abbreviated; fold_token normalizes case, whitespace and a trailing period
+# but cannot expand "ID" to "Identification", so the short form needs its own row.
+Providing false ID,offense,Providing false identification,Abbreviated form of "Providing False Identification" above
+#
+# RUPD 26-039115, logged "Defiant Trespassing; Obstruction; Hindering Apprehension;
+# Possession of a False ID". Narrative: a previously banned non-student who "provided
+# false information and possessed a fake ID". Possession rather than providing, which
+# "Possessing false ID" above already settles -- the category covers the document, not
+# the act of handing it over -- so this is that same wording with an article added.
+Possession of a False ID,offense,Providing false identification,Article-form variant of "Possessing false ID" above

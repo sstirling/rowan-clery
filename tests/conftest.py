@@ -51,8 +51,20 @@ TOTAL_INCIDENTS = sum(count for _, count in REAL_SHEETS.values())
 # No row count is pinned: this sheet grows daily, and asserting a count here would turn
 # a routine append into a test failure. Refresh the fixture when a month closes, then
 # move it into REAL_SHEETS with its final count.
+# Keys are FIXTURE BASENAMES, not file ids. For October the two are the same, but
+# Rowan recycles the ids themselves: the id that served July 2026 now serves November
+# 2026, and the one that served August now serves December. Keying this corpus by id
+# would collide with the frozen July and August entries in REAL_SHEETS above, and
+# because `live_sheets` merges the two dicts the later month would silently evict the
+# earlier one from the only test that stands in for the scheduled run.
+#
+# The same collision is waiting for whoever closes November: it cannot simply move to
+# REAL_SHEETS under its file id while July holds that id. Give it a basename key there
+# too, or the golden corpus loses a month without failing anything.
 CURRENT_SHEETS = {
     "1vVeupKAr-Wj6BYogmaOTPjmWvF1zR_I5u9lJsD73p3I": "October 2026",
+    "november-2026": "November 2026",
+    "december-2026": "December 2026",
 }
 
 

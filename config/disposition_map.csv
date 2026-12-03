@@ -410,3 +410,20 @@ trespass notices issued,outcome,trespass_notice,Plural-notice form of "trespass 
 # and "student arrested": student_flag is derived separately, and splitting an outcome by
 # affiliation would undercount the series on both sides.
 non-student issued trespass notice,outcome,trespass_notice,Affiliation belongs in student_flag rather than a flag
+#
+# Added 2026-12-03. One token, from a November row (RUPD 26-039532 CAD, 26-039573/
+# CSA 90285/ GEN 90382, logged "Closed; Reporting party provided with resources and
+# citizen's complaint info.; Addressed by University Department; TRO Issued").
+#
+# Two outcomes fused with "and" where Rowan's own convention is a semicolon -- the same
+# shape as the comma-fused Nature tokens in category_map.csv. Both halves are already
+# mapped standalone, as "reporting party provided resources" and "reporting party
+# provided citizen's complaint info", so this row carries BOTH flags. Mapping it to
+# either flag alone would drop a real outcome from a domestic-violence row, which is
+# the undercount the strict map exists to prevent.
+#
+# Note the disagreement this leaves with the legacy token "advised on
+# services/complaint process" above, which names both outcomes but carries only
+# rp_referred_to_complaint. Left as it is pending review: changing it would move
+# pre-2026 rp_provided_resources counts.
+reporting party provided with resources and citizen's complaint info,outcome,rp_provided_resources|rp_referred_to_complaint,Two outcomes fused with "and" instead of a semicolon
