@@ -1,5 +1,6 @@
 {
   "alarms": [
+    "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts (December 2026 Daily Crime Log): now banners as December 2026, but the archive holds August 2026 under this id — confirmed over 2 runs. Retiring those rows as source_removed; every field is preserved.",
     "1TLdzJn6iUkTi7KIUYR7A1uH-_c6NLy8yqCn3Wc16mAE (June 2026 Daily Crime Log): absent for 54 runs — treating the source file as removed. Its rows are preserved in full."
   ],
   "archive_rows": 2672,
@@ -10,7 +11,7 @@
       "name": "November 2026 Daily Crime Log",
       "rows": 89,
       "sha256": "763a7b8cc5f9cbe23dc3b8615dceb535c9b2116f8a57ce6784b8a1cf3f21f898",
-      "snapshot_written": true,
+      "snapshot_written": false,
       "status": "ok"
     },
     "1HULCgv9mk7XMkfC2DKkBaOUm5rA00aVfO83lU9489p0": {
@@ -26,7 +27,7 @@
       "name": "December 2026 Daily Crime Log",
       "rows": 17,
       "sha256": "cc22061f781b9dda73dc68a84272798acc3c83217a90935eb8e659a42570a374",
-      "snapshot_written": true,
+      "snapshot_written": false,
       "status": "ok"
     },
     "1TLdzJn6iUkTi7KIUYR7A1uH-_c6NLy8yqCn3Wc16mAE": {
@@ -39,7 +40,7 @@
       "name": "October 2026 Daily Crime Log",
       "rows": 191,
       "sha256": "538702d8962727604d94755e073017cf941e93408df2d38528697232812f714a",
-      "snapshot_written": true,
+      "snapshot_written": false,
       "status": "ok"
     }
   },
@@ -49,26 +50,25 @@
     "status": "ok"
   },
   "merge": {
-    "added": 28,
-    "amended": 5,
+    "added": 0,
+    "amended": 0,
     "changed": true,
-    "missing": 1,
+    "missing": 0,
     "quarantined": [],
     "reappeared": 0,
     "relocated": 0,
-    "source_removed": 0,
-    "superseded": 1,
-    "unchanged": 374,
+    "source_removed": 42,
+    "superseded": 0,
+    "unchanged": 407,
     "unfetched": [],
     "warnings": [
       "1vVeupKAr-Wj6BYogmaOTPjmWvF1zR_I5u9lJsD73p3I: 1 row(s) absent — advancing confirmation ladder"
     ],
     "withdrawn": 0
   },
-  "summary": "+28 added, 5 amended, 1 missing, 0 withdrawn, 0 source-removed, 0 reappeared, 1 superseded",
+  "summary": "+0 added, 0 amended, 0 missing, 0 withdrawn, 42 source-removed, 0 reappeared, 0 superseded",
   "warnings": [
     "1 pinned file(s) absent from the listing: ['1TLdzJn6iUkTi7KIUYR7A1uH-_c6NLy8yqCn3Wc16mAE']",
-    "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts (December 2026 Daily Crime Log): banners as December 2026 but the archive holds August 2026 under this id; confirmation 1 of 2. Those rows are left untouched and are not scored against this fetch.",
     "1vVeupKAr-Wj6BYogmaOTPjmWvF1zR_I5u9lJsD73p3I: 1 row(s) absent — advancing confirmation ladder"
   ]
 }
