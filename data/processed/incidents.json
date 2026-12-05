@@ -16,13 +16,14 @@
   },
   {
    "year": "2026-27",
-   "incidents": 427,
-   "months_covered": 4,
+   "incidents": 454,
+   "months_covered": 5,
    "months": [
     "2026-08",
     "2026-09",
     "2026-10",
-    "2026-11"
+    "2026-11",
+    "2026-12"
    ],
    "complete": false,
    "eras": [
@@ -46,13 +47,14 @@
   },
   {
    "year": "2026-27",
-   "incidents": 410,
-   "months_covered": 4,
+   "incidents": 437,
+   "months_covered": 5,
    "months": [
     "2026-08",
     "2026-09",
     "2026-10",
-    "2026-11"
+    "2026-11",
+    "2026-12"
    ],
    "complete": false,
    "eras": [
@@ -64,55 +66,56 @@
   "default": "occurred",
   "window_start": "2026-06",
   "window_start_label": "June 2026",
-  "total": 464,
-  "shown": 444,
+  "total": 491,
+  "shown": 471,
   "excluded_no_date": 11,
   "excluded_before_window": 9,
   "lag_median_days": {
    "CSA": 0.2,
-   "GPD": 17.3,
+   "GPD": 18.6,
    "RUPD": 0.0
   }
  },
- "generated_utc": "2026-11-30T02:45:35+00:00",
+ "generated_utc": "2026-12-04T10:42:19+00:00",
  "archive_started": "2026-10-01",
  "source_folder": "https://drive.google.com/drive/folders/1nYFW4qkOa-r9tCHyB5-lI1qin7giAD4p",
  "published_era": {
   "id": "drive-2026",
   "label": "Google Sheets on Drive",
-  "count": 477,
+  "count": 505,
   "since": "June 2026"
  },
  "counts": {
-  "total_archived": 477,
-  "currently_published": 423,
-  "no_longer_published": 41,
-  "superseded": 13,
-  "distinct_incidents": 464,
+  "total_archived": 505,
+  "currently_published": 408,
+  "no_longer_published": 83,
+  "superseded": 14,
+  "distinct_incidents": 491,
   "withdrawn": 4,
-  "source_removed": 37
+  "source_removed": 79
  },
  "status": {
-  "last_run": "2026-11-30",
-  "last_successful_run": "2026-11-30",
+  "last_run": "2026-12-04",
+  "last_successful_run": "2026-12-04",
   "staleness_days": 0,
   "alarms": [
-   "1TLdzJn6iUkTi7KIUYR7A1uH-_c6NLy8yqCn3Wc16mAE (June 2026 Daily Crime Log): absent for 53 runs — treating the source file as removed. Its rows are preserved in full."
+   "1TLdzJn6iUkTi7KIUYR7A1uH-_c6NLy8yqCn3Wc16mAE (June 2026 Daily Crime Log): absent for 55 runs — treating the source file as removed. Its rows are preserved in full."
   ],
   "warnings": [
-   "1 pinned file(s) absent from the listing: ['1TLdzJn6iUkTi7KIUYR7A1uH-_c6NLy8yqCn3Wc16mAE']"
+   "1 pinned file(s) absent from the listing: ['1TLdzJn6iUkTi7KIUYR7A1uH-_c6NLy8yqCn3Wc16mAE']",
+   "1vVeupKAr-Wj6BYogmaOTPjmWvF1zR_I5u9lJsD73p3I: 1 row(s) absent — advancing confirmation ladder"
   ]
  },
  "activity": {
   "window_days": 7,
-  "since": "2026-11-23",
-  "until": "2026-11-30",
-  "added": 31,
-  "amended": 2,
+  "since": "2026-11-27",
+  "until": "2026-12-04",
+  "added": 28,
+  "amended": 5,
   "withdrawn": 0,
-  "aged_out": 0,
-  "runs_in_window": 8,
-  "checked_total": 53,
+  "aged_out": 42,
+  "runs_in_window": 6,
+  "checked_total": 55,
   "staleness_days": 0
  },
  "incidents": [
@@ -167,7 +170,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-04",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -221,7 +224,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-25",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -271,11 +274,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -327,7 +330,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -381,7 +384,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -434,7 +437,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -487,7 +490,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -540,7 +543,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -594,7 +597,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -647,7 +650,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -755,7 +758,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -806,11 +809,11 @@
    "occurred_month_key": "2026-07",
    "occurred_school_year": "2025-26",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -862,7 +865,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -916,7 +919,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-11",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -1025,7 +1028,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-14",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -1078,7 +1081,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -1185,7 +1188,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -1239,7 +1242,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -1289,10 +1292,62 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
+   "missing_since": "2026-12-03",
+   "flags": []
+  },
+  {
+   "uid": "0c6c49ea7e260503",
+   "case_number": "RUPD 26-035208",
+   "agencies": [
+    "RUPD"
+   ],
+   "reported": {
+    "value": "2026-10-24T17:51:00",
+    "precision": "minute",
+    "raw": "10/24/26 17:51",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-10-24T17:20:00",
+    "precision": "minute",
+    "raw": "10/24/26 17:20",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 0.52,
+   "nature_raw": "Motor Vehicle Theft (Electric Scooter)",
+   "categories": [
+    "Motor vehicle theft"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "Student reported to RUPD that their E-scooter was stolen.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Outside of Student Center",
+   "disposition_raw": "Open/Active",
+   "disposition_flags": [
+    "open_active"
+   ],
+   "disposition_amended": false,
+   "month": "October 2026",
+   "month_key": "2026-10",
+   "school_year": "2026-27",
+   "occurred_month": "October 2026",
+   "occurred_month_key": "2026-10",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -1347,7 +1402,7 @@
    "status": "active",
    "revision": 3,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -1403,7 +1458,59 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-02",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "10109e9d8c267e33",
+   "case_number": "RUPD 26-039143",
+   "agencies": [
+    "RUPD"
+   ],
+   "reported": {
+    "value": "2026-11-25T18:33:00",
+    "precision": "minute",
+    "raw": "11/25/26 18:33",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-11-24T17:54:00",
+    "precision": "minute",
+    "raw": "11/24/26 17:54",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 24.65,
+   "nature_raw": "Theft",
+   "categories": [
+    "Theft"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "A student reported that their bicycle was stolen.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Outside of Chestnut Hall",
+   "disposition_raw": "Open/Active",
+   "disposition_flags": [
+    "open_active"
+   ],
+   "disposition_amended": false,
+   "month": "November 2026",
+   "month_key": "2026-11",
+   "school_year": "2026-27",
+   "occurred_month": "November 2026",
+   "occurred_month_key": "2026-11",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -1457,7 +1564,60 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "10eb2f96ddc542dc",
+   "case_number": "GPD 26-039490",
+   "agencies": [
+    "GPD"
+   ],
+   "reported": {
+    "value": "2026-12-01T11:12:00",
+    "precision": "minute",
+    "raw": "12/1/26 11:12",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-10-30T00:10:00",
+    "precision": "minute",
+    "raw": "10/30/26 0:10",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 779.03,
+   "nature_raw": "Possession of open container of alcohol",
+   "categories": [
+    "Alcohol violation"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "GPD issued a summons to a student and a non-student for possession of an open alcohol container.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "E. New St./ Academy St.",
+   "disposition_raw": "Glassboro Police Case; Subjects issued summons",
+   "disposition_flags": [
+    "glassboro_pd",
+    "summons_issued"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "October 2026",
+   "occurred_month_key": "2026-10",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -1509,7 +1669,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-02",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -1562,7 +1722,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -1671,7 +1831,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -1777,7 +1937,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -1827,11 +1987,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -1883,7 +2043,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -1936,7 +2096,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -1988,7 +2148,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -2041,7 +2201,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -2096,7 +2256,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-15",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -2149,7 +2309,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -2202,7 +2362,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -2256,7 +2416,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -2369,7 +2529,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -2422,7 +2582,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -2476,7 +2636,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-11",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -2529,7 +2689,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-08",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -2585,7 +2745,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-14",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -2637,7 +2797,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-17",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -2689,7 +2849,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-02",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -2796,7 +2956,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-06",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -2849,7 +3009,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -2902,7 +3062,61 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "1dd4f2ebcd23944e",
+   "case_number": "GEN 89975",
+   "agencies": [
+    "GEN"
+   ],
+   "reported": {
+    "value": "2026-11-20T13:19:00",
+    "precision": "minute",
+    "raw": "11/20/26 13:19",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-10-12",
+    "precision": "day",
+    "raw": "10/12/26 Unk.",
+    "ongoing": false
+   },
+   "reporting_lag_hours": null,
+   "nature_raw": "Harassment; Domestic Violence; Stalking",
+   "categories": [
+    "Harassment",
+    "Domestic violence",
+    "Stalking"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "Student reported to a campus official that a student ex-partner was harassing them.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Edgewood Park Apts.",
+   "disposition_raw": "Incident not reported to RUPD; Addressed by University Department",
+   "disposition_flags": [
+    "not_reported_to_rupd",
+    "referred_university"
+   ],
+   "disposition_amended": false,
+   "month": "November 2026",
+   "month_key": "2026-11",
+   "school_year": "2026-27",
+   "occurred_month": "October 2026",
+   "occurred_month_key": "2026-10",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -2956,7 +3170,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -3009,7 +3223,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -3062,7 +3276,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -3165,11 +3379,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -3222,7 +3436,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -3274,7 +3488,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -3326,7 +3540,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-13",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -3379,7 +3593,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -3432,7 +3646,62 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "257e9a26ea8b2c4b",
+   "case_number": "CSA 90143/ GEN 90145/ RUPD 26-039121",
+   "agencies": [
+    "RUPD",
+    "CSA",
+    "GEN"
+   ],
+   "reported": {
+    "value": "2026-11-25T09:21:00",
+    "precision": "minute",
+    "raw": "11/25/26 9:21",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-11-11T19:45:00",
+    "precision": "minute",
+    "raw": "11/11/26 19:45",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 325.6,
+   "nature_raw": "Harassment",
+   "categories": [
+    "Harassment"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "A student reported being threatened by another student during a student club meeting.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Robinson Hall",
+   "disposition_raw": "Closed; Reporting party declined police involvement",
+   "disposition_flags": [
+    "closed",
+    "rp_declined"
+   ],
+   "disposition_amended": false,
+   "month": "November 2026",
+   "month_key": "2026-11",
+   "school_year": "2026-27",
+   "occurred_month": "November 2026",
+   "occurred_month_key": "2026-11",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -3485,7 +3754,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -3588,7 +3857,60 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "283bdd1baaad1cbe",
+   "case_number": "GPD 26-041213",
+   "agencies": [
+    "GPD"
+   ],
+   "reported": {
+    "value": "2026-12-01T11:34:00",
+    "precision": "minute",
+    "raw": "12/1/26 11:34",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-11-13T22:57:00",
+    "precision": "minute",
+    "raw": "11/13/26 22:57",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 420.62,
+   "nature_raw": "Possession of open container of alcohol",
+   "categories": [
+    "Alcohol violation"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "GPD issued a summons to a student for possession of an open alcohol container.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "E. New St./ N. Main St.",
+   "disposition_raw": "Glassboro Police Case; Subject issued summons",
+   "disposition_flags": [
+    "glassboro_pd",
+    "summons_issued"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "November 2026",
+   "occurred_month_key": "2026-11",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -3644,7 +3966,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -3697,7 +4019,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -3753,7 +4075,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-19",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -3807,7 +4129,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -3859,7 +4181,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -3913,7 +4235,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -3966,7 +4288,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -4018,7 +4340,60 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-15",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "2d76b005faaea0b8",
+   "case_number": "GPD 26-039794",
+   "agencies": [
+    "GPD"
+   ],
+   "reported": {
+    "value": "2026-12-01T11:12:00",
+    "precision": "minute",
+    "raw": "12/1/26 11:12",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-10-31T22:53:00",
+    "precision": "minute",
+    "raw": "10/31/26 22:53",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 732.32,
+   "nature_raw": "Possession of open container of alcohol",
+   "categories": [
+    "Alcohol violation"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "GPD issued a summons to a student for possession of an open alcohol container.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Carpenter St./ Wilson Ave.",
+   "disposition_raw": "Glassboro Police Case; Subject issued summons",
+   "disposition_flags": [
+    "glassboro_pd",
+    "summons_issued"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "October 2026",
+   "occurred_month_key": "2026-10",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -4125,7 +4500,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -4178,7 +4553,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-06",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -4232,7 +4607,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -4288,7 +4663,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -4341,7 +4716,59 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "2faf0a35f94ea01e",
+   "case_number": "RUPD 26-039358",
+   "agencies": [
+    "RUPD"
+   ],
+   "reported": {
+    "value": "2026-11-28T14:09:00",
+    "precision": "minute",
+    "raw": "11/28/26 14:09",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-11-27T19:33:00",
+    "precision": "minute",
+    "raw": "11/27/26 19:33",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 18.6,
+   "nature_raw": "Motor Vehicle Theft (Electric Scooter)",
+   "categories": [
+    "Motor vehicle theft"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "Student reported to RUPD that their E-scooter was stolen. An additional E-scooter was also observed being stolen on video footage.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Outside of Rowan Blvd. Apts.",
+   "disposition_raw": "Open/Active",
+   "disposition_flags": [
+    "open_active"
+   ],
+   "disposition_amended": false,
+   "month": "November 2026",
+   "month_key": "2026-11",
+   "school_year": "2026-27",
+   "occurred_month": "November 2026",
+   "occurred_month_key": "2026-11",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -4394,7 +4821,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -4446,7 +4873,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-17",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -4554,7 +4981,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -4609,7 +5036,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-15",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -4662,7 +5089,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -4717,7 +5144,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -4770,7 +5197,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -4823,7 +5250,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -4876,7 +5303,61 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "342659228c570e73",
+   "case_number": "GPD 26-033674/ RUPD 26-029694 CAD",
+   "agencies": [
+    "RUPD",
+    "GPD"
+   ],
+   "reported": {
+    "value": "2026-12-01T14:08:00",
+    "precision": "minute",
+    "raw": "12/1/26 14:08",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-09-12T03:07:00",
+    "precision": "minute",
+    "raw": "9/12/26 3:07",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 1931.02,
+   "nature_raw": "Disorderly conduct",
+   "categories": [
+    "Disorderly conduct"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "GPD issued a summons to three individuals (2 students/1 non-student) for attempting to damage a flock camera.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Campus",
+   "disposition_raw": "Glassboro Police Case; Subjects issued summons",
+   "disposition_flags": [
+    "glassboro_pd",
+    "summons_issued"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "September 2026",
+   "occurred_month_key": "2026-09",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -4930,7 +5411,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -4984,7 +5465,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -5038,7 +5519,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-14",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -5091,7 +5572,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -5144,7 +5625,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -5202,7 +5683,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -5255,7 +5736,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -5361,7 +5842,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -5415,7 +5896,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-25",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -5471,7 +5952,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -5524,7 +6005,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-22",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -5576,7 +6057,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -5630,10 +6111,65 @@
    "occurred_month_key": "2026-11",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "superseded",
    "revision": 1,
    "first_seen_by_archive": "2026-11-04",
    "last_verified": "2026-11-30",
+   "missing_since": "",
+   "flags": [
+    "superseded_identity"
+   ]
+  },
+  {
+   "uid": "3b3cf3d85a25722a",
+   "case_number": "GPD 26-040519",
+   "agencies": [
+    "GPD"
+   ],
+   "reported": {
+    "value": "2026-12-01T11:12:00",
+    "precision": "minute",
+    "raw": "12/1/26 11:12",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-11-07T01:54:00",
+    "precision": "minute",
+    "raw": "11/7/26 1:54",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 585.3,
+   "nature_raw": "Public urination",
+   "categories": [
+    "Public urination"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "GPD issued a summons to two students for urinating in public.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "E. New St./ Academy St.",
+   "disposition_raw": "Glassboro Police Case; Subjects issued summons",
+   "disposition_flags": [
+    "glassboro_pd",
+    "summons_issued"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "November 2026",
+   "occurred_month_key": "2026-11",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -5687,7 +6223,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -5845,7 +6381,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-13",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -5897,7 +6433,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -5950,7 +6486,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -6001,11 +6537,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -6057,7 +6593,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -6110,7 +6646,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -6163,7 +6699,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -6213,11 +6749,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -6270,7 +6806,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -6323,7 +6859,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -6379,7 +6915,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-14",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -6431,7 +6967,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-14",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -6483,7 +7019,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-22",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -6536,7 +7072,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -6589,7 +7125,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -6644,7 +7180,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -6698,7 +7234,60 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "442bcc589876389b",
+   "case_number": "RUPD 26-039756",
+   "agencies": [
+    "RUPD"
+   ],
+   "reported": {
+    "value": "2026-12-01T20:02:00",
+    "precision": "minute",
+    "raw": "12/1/26 20:02",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-12-01T20:02:00",
+    "precision": "minute",
+    "raw": "12/1/26 20:02",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 0.0,
+   "nature_raw": "Possession of open container of alcohol",
+   "categories": [
+    "Alcohol violation"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "RUPD issued a summons to a non-student for possession of an open alcohol container.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Chestnut Hall lot",
+   "disposition_raw": "Closed; Subject issued summons",
+   "disposition_flags": [
+    "closed",
+    "summons_issued"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "December 2026",
+   "occurred_month_key": "2026-12",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -6751,7 +7340,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -6804,7 +7393,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -6855,7 +7444,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-16",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -6905,11 +7494,11 @@
    "occurred_month_key": "2026-07",
    "occurred_school_year": "2025-26",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -6961,7 +7550,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -7013,7 +7602,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -7066,7 +7655,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-18",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -7177,7 +7766,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-17",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -7231,7 +7820,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -7284,7 +7873,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -7336,7 +7925,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-22",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -7390,7 +7979,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -7443,7 +8032,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -7496,7 +8085,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -7549,7 +8138,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -7606,7 +8195,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -7659,7 +8248,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -7712,11 +8301,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -7768,7 +8357,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-04",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -7823,7 +8412,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -7876,7 +8465,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -7929,7 +8518,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -7982,7 +8571,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -8035,7 +8624,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -8088,7 +8677,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -8143,7 +8732,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -8196,7 +8785,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -8249,7 +8838,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -8307,7 +8896,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -8415,7 +9004,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -8467,7 +9056,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-05",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -8520,7 +9109,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-13",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -8573,7 +9162,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -8626,7 +9215,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -8679,7 +9268,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -8732,7 +9321,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -8782,11 +9371,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -8837,7 +9426,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-25",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -8891,7 +9480,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -8941,11 +9530,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -8997,7 +9586,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -9051,7 +9640,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-16",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -9109,7 +9698,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -9163,7 +9752,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -9216,7 +9805,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -9269,7 +9858,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -9322,7 +9911,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-19",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -9375,7 +9964,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -9427,7 +10016,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-22",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -9479,7 +10068,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-17",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -9530,11 +10119,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -9586,7 +10175,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -9639,7 +10228,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -9690,11 +10279,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -9754,6 +10343,59 @@
    ]
   },
   {
+   "uid": "5fee00aa4945b23d",
+   "case_number": "CSA 88476",
+   "agencies": [
+    "CSA"
+   ],
+   "reported": {
+    "value": "2026-10-23T20:27:00",
+    "precision": "minute",
+    "raw": "10/23/26 20:27",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-10-23T17:30:00",
+    "precision": "minute",
+    "raw": "10/23/26 17:30",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 2.95,
+   "nature_raw": "Criminal mischief",
+   "categories": [
+    "Criminal mischief"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "RLUH staff found a damaged exit sign",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Mullica Hall",
+   "disposition_raw": "Incident not reported to RUPD; Addressed by University Department",
+   "disposition_flags": [
+    "not_reported_to_rupd",
+    "referred_university"
+   ],
+   "disposition_amended": false,
+   "month": "October 2026",
+   "month_key": "2026-10",
+   "school_year": "2026-27",
+   "occurred_month": "October 2026",
+   "occurred_month_key": "2026-10",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
+   "missing_since": "",
+   "flags": []
+  },
+  {
    "uid": "600e56cabbba3fc1",
    "case_number": "RUPD 26-031375",
    "agencies": [
@@ -9805,7 +10447,7 @@
    "status": "active",
    "revision": 3,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -9858,7 +10500,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -9911,7 +10553,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -9964,7 +10606,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -10017,7 +10659,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -10125,7 +10767,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -10178,7 +10820,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -10231,7 +10873,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -10284,7 +10926,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -10337,7 +10979,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -10390,7 +11032,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -10444,7 +11086,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -10496,7 +11138,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-17",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -10549,7 +11191,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-21",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -10602,7 +11244,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-12",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -10654,7 +11296,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -10707,7 +11349,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -10758,11 +11400,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -10814,7 +11456,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-02",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -10868,7 +11510,60 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "6842224281f39c7e",
+   "case_number": "GPD 26-039788",
+   "agencies": [
+    "GPD"
+   ],
+   "reported": {
+    "value": "2026-12-01T11:12:00",
+    "precision": "minute",
+    "raw": "12/1/26 11:12",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-10-31T22:29:00",
+    "precision": "minute",
+    "raw": "10/31/26 22:29",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 732.72,
+   "nature_raw": "Possession of open container of alcohol",
+   "categories": [
+    "Alcohol violation"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "GPD issued a summons to a student for possession of an open alcohol container.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Williamsburg Ct./ Carpenter St.",
+   "disposition_raw": "Glassboro Police Case; Subject issued summons",
+   "disposition_flags": [
+    "glassboro_pd",
+    "summons_issued"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "October 2026",
+   "occurred_month_key": "2026-10",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -10921,7 +11616,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -10974,7 +11669,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -11027,7 +11722,61 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "69cf527ec42ff660",
+   "case_number": "GPD 26-039658",
+   "agencies": [
+    "GPD"
+   ],
+   "reported": {
+    "value": "2026-12-01T11:12:00",
+    "precision": "minute",
+    "raw": "12/1/26 11:12",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-10-30T23:59:00",
+    "precision": "minute",
+    "raw": "10/30/26 23:59",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 755.22,
+   "nature_raw": "Providing false ID; Hindering apprehension",
+   "categories": [
+    "Providing false identification",
+    "Obstruction"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "GPD arrested a non-student for providing false ID and hindering apprehension.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Rowan Blvd./ Victoria St.",
+   "disposition_raw": "Glassboro Police Case; Subject arrested",
+   "disposition_flags": [
+    "glassboro_pd",
+    "arrested"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "October 2026",
+   "occurred_month_key": "2026-10",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -11077,11 +11826,11 @@
    "occurred_month_key": "2026-07",
    "occurred_school_year": "2025-26",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -11105,18 +11854,19 @@
     "range_end": null
    },
    "reporting_lag_hours": 0.0,
-   "nature_raw": "Defiant Trespassing",
+   "nature_raw": "Defiant Trespassing; Possession of open container of alcohol",
    "categories": [
-    "Trespassing"
+    "Trespassing",
+    "Alcohol violation"
    ],
    "reclassified_from": [],
    "unclassified": [],
    "unclassified_disposition": [],
-   "narrative": "RUPD arrested a previously banned non-student for being present on campus.",
+   "narrative": "RUPD arrested a previously banned non-student for being present on campus and possession of an open alcohol container.",
    "campus": "Glassboro",
    "campus_raw": "Glassboro",
    "era": "drive-2026",
-   "location": "Lot B",
+   "location": "Outside of Edgewood Park Apts.",
    "disposition_raw": "Closed; Subject arrested",
    "disposition_flags": [
     "closed",
@@ -11131,9 +11881,9 @@
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
    "status": "active",
-   "revision": 1,
+   "revision": 2,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -11241,7 +11991,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -11294,7 +12044,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -11352,7 +12102,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -11406,7 +12156,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -11459,7 +12209,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-15",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -11511,7 +12261,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-02",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -11564,7 +12314,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -11616,7 +12366,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-19",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -11668,7 +12418,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -11721,7 +12471,7 @@
    "status": "active",
    "revision": 3,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -11774,7 +12524,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-17",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -11827,7 +12577,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -11880,7 +12630,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -11935,7 +12685,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-12",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -11994,7 +12744,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -12051,7 +12801,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-06",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -12103,7 +12853,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-02",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -12156,7 +12906,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-05",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -12209,7 +12959,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-25",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -12262,7 +13012,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -12369,7 +13119,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-08",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -12423,7 +13173,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -12476,7 +13226,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-08",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -12529,7 +13279,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -12581,7 +13331,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -12633,11 +13383,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -12690,7 +13440,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -12743,7 +13493,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-25",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -12795,7 +13545,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -12901,7 +13651,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-13",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -12954,7 +13704,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -13009,7 +13759,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -13115,7 +13865,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -13168,7 +13918,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -13221,7 +13971,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -13274,7 +14024,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -13326,7 +14076,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -13430,11 +14180,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -13487,7 +14237,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -13539,7 +14289,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -13592,7 +14342,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -13645,7 +14395,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -13697,7 +14447,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -13751,7 +14501,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -13804,7 +14554,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -13855,11 +14605,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -13912,7 +14662,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-02",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -13964,7 +14714,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -14014,11 +14764,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -14070,7 +14820,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -14127,7 +14877,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -14180,7 +14930,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -14234,7 +14984,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -14338,7 +15088,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-17",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -14388,11 +15138,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -14443,7 +15193,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-19",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -14549,7 +15299,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -14660,7 +15410,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -14713,7 +15463,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-02",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -14766,7 +15516,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -14817,11 +15567,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -14873,7 +15623,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-21",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -14927,7 +15677,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -14979,7 +15729,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-17",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -15034,7 +15784,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -15141,7 +15891,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -15194,7 +15944,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -15246,7 +15996,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-21",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -15302,7 +16052,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -15355,7 +16105,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -15408,7 +16158,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -15461,7 +16211,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-04",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -15514,7 +16264,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -15566,7 +16316,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-02",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -15620,7 +16370,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-13",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -15674,7 +16424,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -15725,11 +16475,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": [
     "near_duplicate"
    ]
@@ -15784,7 +16534,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -15888,11 +16638,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -15944,7 +16694,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -15997,7 +16747,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-11",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -16052,7 +16802,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-19",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -16105,7 +16855,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -16158,7 +16908,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -16211,7 +16961,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-13",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -16268,7 +17018,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-15",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -16320,7 +17070,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-30",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -16376,7 +17126,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-15",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -16429,7 +17179,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -16482,7 +17232,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -16535,7 +17285,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -16584,11 +17334,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 3,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -16693,7 +17443,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -16746,7 +17496,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -16796,11 +17546,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -16851,7 +17601,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -16957,7 +17707,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -17009,7 +17759,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-04",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -17062,7 +17812,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -17168,7 +17918,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -17221,7 +17971,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -17274,7 +18024,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -17327,7 +18077,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -17380,7 +18130,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -17433,7 +18183,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -17486,7 +18236,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -17539,7 +18289,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -17593,7 +18343,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -17645,7 +18395,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-22",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -17703,6 +18453,61 @@
    "flags": []
   },
   {
+   "uid": "ae9654d6b11b98ff",
+   "case_number": "RUPD 26-039115",
+   "agencies": [
+    "RUPD"
+   ],
+   "reported": {
+    "value": "2026-11-25T10:26:00",
+    "precision": "minute",
+    "raw": "11/25/26 10:26",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-11-25T10:26:00",
+    "precision": "minute",
+    "raw": "11/25/26 10:26",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 0.0,
+   "nature_raw": "Defiant Trespassing; Obstruction; Hindering Apprehension; Possession of a False ID",
+   "categories": [
+    "Trespassing",
+    "Obstruction",
+    "Providing false identification"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "RUPD arrested a previously banned non-student on campus, provided false information and possessed a fake ID.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Chestnut Hall-1 Lot",
+   "disposition_raw": "Closed; Subject arrested",
+   "disposition_flags": [
+    "closed",
+    "arrested"
+   ],
+   "disposition_amended": false,
+   "month": "November 2026",
+   "month_key": "2026-11",
+   "school_year": "2026-27",
+   "occurred_month": "November 2026",
+   "occurred_month_key": "2026-11",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
+   "missing_since": "",
+   "flags": []
+  },
+  {
    "uid": "af006607e06dfd72",
    "case_number": "GPD 26-036889",
    "agencies": [
@@ -17751,7 +18556,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -17804,7 +18609,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -17857,7 +18662,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-08",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -17910,7 +18715,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-08",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -18024,6 +18829,60 @@
    "flags": []
   },
   {
+   "uid": "b0bce82a3cdccfec",
+   "case_number": "GPD 26-039527",
+   "agencies": [
+    "GPD"
+   ],
+   "reported": {
+    "value": "2026-12-01T11:12:00",
+    "precision": "minute",
+    "raw": "12/1/26 11:12",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-10-30T03:09:00",
+    "precision": "minute",
+    "raw": "10/30/26 3:09",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 776.05,
+   "nature_raw": "Possession of open container of alcohol; Hindering apprehension",
+   "categories": [
+    "Alcohol violation",
+    "Obstruction"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "GPD issued a summons to a non-student for possession of an open alcohol container and hindering apprehension.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "E. New St./ Academy St.",
+   "disposition_raw": "Glassboro Police Case; Subject issued summons",
+   "disposition_flags": [
+    "glassboro_pd",
+    "summons_issued"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "October 2026",
+   "occurred_month_key": "2026-10",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
+   "missing_since": "",
+   "flags": []
+  },
+  {
    "uid": "b1d1f921eef8db91",
    "case_number": "RUPD 26-029134 CAD/ GPD 26-033184/ CSA 86216, 86534",
    "agencies": [
@@ -18073,7 +18932,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -18126,7 +18985,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-08",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -18179,7 +19038,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -18231,7 +19090,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-15",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -18287,7 +19146,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-19",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -18340,7 +19199,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -18389,11 +19248,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -18446,7 +19305,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -18499,7 +19358,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -18553,7 +19412,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -18606,7 +19465,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -18659,7 +19518,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -18717,6 +19576,59 @@
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-10-01",
    "missing_since": "2026-10-03",
+   "flags": []
+  },
+  {
+   "uid": "b66abd01adf04f64",
+   "case_number": "GPD 26-040515",
+   "agencies": [
+    "GPD"
+   ],
+   "reported": {
+    "value": "2026-12-01T11:34:00",
+    "precision": "minute",
+    "raw": "12/1/26 11:34",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-11-07T01:31:00",
+    "precision": "minute",
+    "raw": "11/7/26 1:31",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 586.05,
+   "nature_raw": "Possession of open container of alcohol",
+   "categories": [
+    "Alcohol violation"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "GPD issued a summons to a non-student for possession of an open alcohol container.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "State St./ E. New St.",
+   "disposition_raw": "Glassboro Police Case; Subject issued summons",
+   "disposition_flags": [
+    "glassboro_pd",
+    "summons_issued"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "November 2026",
+   "occurred_month_key": "2026-11",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
+   "missing_since": "",
    "flags": []
   },
   {
@@ -18820,7 +19732,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-13",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -18873,7 +19785,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -18926,7 +19838,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -18979,7 +19891,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -19031,7 +19943,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-21",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -19063,16 +19975,17 @@
    "reclassified_from": [],
    "unclassified": [],
    "unclassified_disposition": [],
-   "narrative": "A non-student damaged a handrail while skateboarding.",
+   "narrative": "A non-student damaged a handrail while doing parkour.",
    "campus": "Glassboro",
    "campus_raw": "Glassboro",
    "era": "drive-2026",
    "location": "Outside of Student Center",
-   "disposition_raw": "Open/Active",
+   "disposition_raw": "Open/Active; Disposition updated; Closed; No further action",
    "disposition_flags": [
-    "open_active"
+    "closed",
+    "no_further_action"
    ],
-   "disposition_amended": false,
+   "disposition_amended": true,
    "month": "November 2026",
    "month_key": "2026-11",
    "school_year": "2026-27",
@@ -19081,9 +19994,9 @@
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
    "status": "active",
-   "revision": 1,
+   "revision": 2,
    "first_seen_by_archive": "2026-11-25",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -19135,7 +20048,60 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-11",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "ba9742cd58128ad6",
+   "case_number": "GPD 26-041982",
+   "agencies": [
+    "GPD"
+   ],
+   "reported": {
+    "value": "2026-12-01T11:55:00",
+    "precision": "minute",
+    "raw": "12/1/26 11:55",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-11-21T00:41:00",
+    "precision": "minute",
+    "raw": "11/21/26 0:41",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 251.23,
+   "nature_raw": "Public urination",
+   "categories": [
+    "Public urination"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "GPD issued a summons to a student for urinating in public.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Victoria St./ Bulldog Way",
+   "disposition_raw": "Glassboro Police Case; Subject issued summons",
+   "disposition_flags": [
+    "glassboro_pd",
+    "summons_issued"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "November 2026",
+   "occurred_month_key": "2026-11",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -19188,7 +20154,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -19240,11 +20206,11 @@
    "occurred_month_key": null,
    "occurred_school_year": null,
    "occurred_excluded": "no_date",
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -19348,11 +20314,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -19404,7 +20370,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -19510,7 +20476,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -19562,7 +20528,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -19616,7 +20582,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -19666,11 +20632,11 @@
    "occurred_month_key": "2026-07",
    "occurred_school_year": "2025-26",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -19723,7 +20689,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -19776,7 +20742,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -19828,7 +20794,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-22",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -19881,7 +20847,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -19988,7 +20954,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -20061,13 +21027,13 @@
     "range_end": null
    },
    "occurred": {
-    "value": "2026-11-09T23:03:00",
+    "value": "2026-11-09T18:00:00",
     "precision": "minute",
-    "raw": "11/9/26 23:03",
+    "raw": "11/9/26 18:00",
     "ongoing": false,
     "range_end": null
    },
-   "reporting_lag_hours": 0.0,
+   "reporting_lag_hours": 5.05,
    "nature_raw": "Motor Vehicle Theft (Electric Scooter)",
    "categories": [
     "Motor vehicle theft"
@@ -20093,9 +21059,9 @@
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
    "status": "active",
-   "revision": 1,
+   "revision": 2,
    "first_seen_by_archive": "2026-11-12",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -20148,7 +21114,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -20201,7 +21167,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -20253,7 +21219,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -20305,7 +21271,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -20358,7 +21324,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -20412,7 +21378,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -20520,7 +21486,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -20574,7 +21540,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -20628,7 +21594,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -20682,7 +21648,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -20735,7 +21701,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-18",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -20787,7 +21753,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -20845,6 +21811,58 @@
    "flags": []
   },
   {
+   "uid": "cf543f844b56c675",
+   "case_number": "RUPD 26-039576",
+   "agencies": [
+    "RUPD"
+   ],
+   "reported": {
+    "value": "2026-11-30T12:33:00",
+    "precision": "minute",
+    "raw": "11/30/26 12:33",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-11-25T16:00:00",
+    "precision": "minute",
+    "raw": "11/25/26 16:00",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 116.55,
+   "nature_raw": "Theft",
+   "categories": [
+    "Theft"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "Student reported to RUPD that their backpack and laptop were taken.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Student Center",
+   "disposition_raw": "Open/Active",
+   "disposition_flags": [
+    "open_active"
+   ],
+   "disposition_amended": false,
+   "month": "November 2026",
+   "month_key": "2026-11",
+   "school_year": "2026-27",
+   "occurred_month": "November 2026",
+   "occurred_month_key": "2026-11",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
+   "missing_since": "",
+   "flags": []
+  },
+  {
    "uid": "cf76cf2789badb8f",
    "case_number": "GPD 26-033495",
    "agencies": [
@@ -20893,7 +21911,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -20943,10 +21961,63 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
+   "missing_since": "2026-12-03",
+   "flags": []
+  },
+  {
+   "uid": "d05b95216343cc00",
+   "case_number": "GPD 26-039488",
+   "agencies": [
+    "GPD"
+   ],
+   "reported": {
+    "value": "2026-12-01T11:12:00",
+    "precision": "minute",
+    "raw": "12/1/26 11:12",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-10-29T23:49:00",
+    "precision": "minute",
+    "raw": "10/29/26 23:49",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 779.38,
+   "nature_raw": "Public urination",
+   "categories": [
+    "Public urination"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "GPD issued a summons to a student for urinating in public.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "N. Main St./ Victoria St.",
+   "disposition_raw": "Glassboro Police Case; Subject issued summons",
+   "disposition_flags": [
+    "glassboro_pd",
+    "summons_issued"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "October 2026",
+   "occurred_month_key": "2026-10",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -20999,7 +22070,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -21049,11 +22120,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -21107,7 +22178,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -21161,7 +22232,60 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "d2fbc1cf4720018e",
+   "case_number": "GPD 26-038865",
+   "agencies": [
+    "GPD"
+   ],
+   "reported": {
+    "value": "2026-12-01T11:12:00",
+    "precision": "minute",
+    "raw": "12/1/26 11:12",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-10-25T01:58:00",
+    "precision": "minute",
+    "raw": "10/25/26 1:58",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 897.23,
+   "nature_raw": "Littering",
+   "categories": [
+    "Littering"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "GPD issued a summons to a non-student for littering.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Victoria St./ N. Main St.",
+   "disposition_raw": "Glassboro Police Case; Subject issued summons",
+   "disposition_flags": [
+    "glassboro_pd",
+    "summons_issued"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "October 2026",
+   "occurred_month_key": "2026-10",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -21214,7 +22338,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -21268,7 +22392,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -21321,11 +22445,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -21377,7 +22501,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -21426,11 +22550,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -21482,7 +22606,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -21536,7 +22660,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-04",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -21589,7 +22713,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -21643,7 +22767,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -21748,7 +22872,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -21800,7 +22924,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-13",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -21853,7 +22977,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-08",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -21907,7 +23031,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -21961,7 +23085,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-13",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -22014,7 +23138,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -22064,10 +23188,67 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
+   "missing_since": "2026-12-03",
+   "flags": []
+  },
+  {
+   "uid": "daed217688e7a47b",
+   "case_number": "RUPD 26-036438, 26-036460 CAD/ CSA 98032",
+   "agencies": [
+    "RUPD",
+    "CSA"
+   ],
+   "reported": {
+    "value": "2026-11-02T23:28:00",
+    "precision": "minute",
+    "raw": "11/2/26 23:28",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-11-02T23:28:00",
+    "precision": "minute",
+    "raw": "11/2/26 23:28",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 0.0,
+   "nature_raw": "Harassment; Domestic Violence; Stalking",
+   "categories": [
+    "Harassment",
+    "Domestic violence",
+    "Stalking"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "Student reported to RUPD that a student ex-partner was harassing and threatening damage to their property.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "57 N. Main St. Apts./ Mick Dr. parking garage",
+   "disposition_raw": "Open/Active; Addressed by University Department; Building trespassing warning issued",
+   "disposition_flags": [
+    "open_active",
+    "referred_university",
+    "trespass_notice"
+   ],
+   "disposition_amended": false,
+   "month": "November 2026",
+   "month_key": "2026-11",
+   "school_year": "2026-27",
+   "occurred_month": "November 2026",
+   "occurred_month_key": "2026-11",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -22122,7 +23303,60 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "dbbf0daf2b5aaeca",
+   "case_number": "GPD 26-039485",
+   "agencies": [
+    "GPD"
+   ],
+   "reported": {
+    "value": "2026-12-01T11:12:00",
+    "precision": "minute",
+    "raw": "12/1/26 11:12",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-10-29T23:15:00",
+    "precision": "minute",
+    "raw": "10/29/26 23:15",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 779.95,
+   "nature_raw": "Possession of open container of alcohol",
+   "categories": [
+    "Alcohol violation"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "GPD issued a summons to two non-students for possession of an open alcohol container.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Carpenter St./ N. Main St.",
+   "disposition_raw": "Glassboro Police Case; Subjects issued summons",
+   "disposition_flags": [
+    "glassboro_pd",
+    "summons_issued"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "October 2026",
+   "occurred_month_key": "2026-10",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -22172,11 +23406,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -22228,11 +23462,64 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": [
     "near_duplicate"
    ]
+  },
+  {
+   "uid": "de885f72abafc152",
+   "case_number": "GPD 26-039499",
+   "agencies": [
+    "GPD"
+   ],
+   "reported": {
+    "value": "2026-12-01T11:12:00",
+    "precision": "minute",
+    "raw": "12/1/26 11:12",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-10-30T00:55:00",
+    "precision": "minute",
+    "raw": "10/30/26 0:55",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 778.28,
+   "nature_raw": "Possession of open container of alcohol",
+   "categories": [
+    "Alcohol violation"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "GPD issued a summons to a non-student for possession of an open alcohol container.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Bulldog Way/ Victoria St.",
+   "disposition_raw": "Glassboro Police Case; Subject issued summons",
+   "disposition_flags": [
+    "glassboro_pd",
+    "summons_issued"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "October 2026",
+   "occurred_month_key": "2026-10",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
+   "missing_since": "",
+   "flags": []
   },
   {
    "uid": "de8b3bce82103688",
@@ -22283,7 +23570,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-15",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -22336,7 +23623,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-08",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -22388,7 +23675,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-05",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -22440,7 +23727,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -22493,7 +23780,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-08",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -22548,7 +23835,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-17",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -22603,7 +23890,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-19",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -22656,7 +23943,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -22708,7 +23995,113 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-02",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "e211377f51c6318b",
+   "case_number": "GPD 26-036104",
+   "agencies": [
+    "GPD"
+   ],
+   "reported": {
+    "value": "2026-10-15T11:08:00",
+    "precision": "minute",
+    "raw": "10/15/26 11:08",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-10-02T00:45:00",
+    "precision": "minute",
+    "raw": "10/2/26 0:45",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 322.38,
+   "nature_raw": "DWI",
+   "categories": [
+    "DWI"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "GPD arrested a non-student for DWI.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Carpenter St.",
+   "disposition_raw": "Glassboro Police Case; Subject arrested",
+   "disposition_flags": [
+    "glassboro_pd",
+    "arrested"
+   ],
+   "disposition_amended": false,
+   "month": "October 2026",
+   "month_key": "2026-10",
+   "school_year": "2026-27",
+   "occurred_month": "October 2026",
+   "occurred_month_key": "2026-10",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "e258008b9870b638",
+   "case_number": "GPD 26-039799",
+   "agencies": [
+    "GPD"
+   ],
+   "reported": {
+    "value": "2026-12-01T11:12:00",
+    "precision": "minute",
+    "raw": "12/1/26 11:12",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-10-31T23:06:00",
+    "precision": "minute",
+    "raw": "10/31/26 23:06",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 732.1,
+   "nature_raw": "Possession of open container of alcohol",
+   "categories": [
+    "Alcohol violation"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "GPD issued a summons to a non-student for possession of an open alcohol container.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Carpenter St./ Campus Terrace",
+   "disposition_raw": "Glassboro Police Case; Subject issued summons",
+   "disposition_flags": [
+    "glassboro_pd",
+    "summons_issued"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "October 2026",
+   "occurred_month_key": "2026-10",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -22744,11 +24137,12 @@
    "campus_raw": "Glassboro",
    "era": "drive-2026",
    "location": "Business Hall",
-   "disposition_raw": "Open/Active",
+   "disposition_raw": "Open/Active; Disposition updated; Closed; Referred to University Department",
    "disposition_flags": [
-    "open_active"
+    "closed",
+    "referred_university"
    ],
-   "disposition_amended": false,
+   "disposition_amended": true,
    "month": "November 2026",
    "month_key": "2026-11",
    "school_year": "2026-27",
@@ -22757,9 +24151,9 @@
    "occurred_school_year": null,
    "occurred_excluded": "no_date",
    "status": "active",
-   "revision": 1,
+   "revision": 2,
    "first_seen_by_archive": "2026-11-04",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -22863,11 +24257,11 @@
    "occurred_month_key": null,
    "occurred_school_year": null,
    "occurred_excluded": "before_window",
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -22971,11 +24365,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -23026,7 +24420,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -23078,7 +24472,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -23131,7 +24525,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -23184,7 +24578,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -23237,7 +24631,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -23338,11 +24732,11 @@
    "occurred_month_key": "2026-10",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "missing",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -23445,11 +24839,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -23558,7 +24952,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -23610,7 +25004,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -23663,7 +25057,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -23771,7 +25165,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -23824,7 +25218,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -23877,7 +25271,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -23967,11 +25361,13 @@
    "campus_raw": "Glassboro",
    "era": "drive-2026",
    "location": "114 Victoria St. Apts.",
-   "disposition_raw": "Open/Active",
+   "disposition_raw": "Open/Active; Disposition updated; Closed; Property located; Unfounded by officer",
    "disposition_flags": [
-    "open_active"
+    "closed",
+    "property_recovered",
+    "unfounded"
    ],
-   "disposition_amended": false,
+   "disposition_amended": true,
    "month": "November 2026",
    "month_key": "2026-11",
    "school_year": "2026-27",
@@ -23980,9 +25376,9 @@
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
    "status": "active",
-   "revision": 1,
+   "revision": 2,
    "first_seen_by_archive": "2026-11-17",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -24035,7 +25431,69 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "f13976fed6f7aa29",
+   "case_number": "RUPD 26-039532 CAD, 26-039573/ CSA 90285/ GEN 90382",
+   "agencies": [
+    "RUPD",
+    "CSA",
+    "GEN"
+   ],
+   "reported": {
+    "value": "2026-11-30T05:06:00",
+    "precision": "minute",
+    "raw": "11/30/26 5:06",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-11-30T05:00:00",
+    "precision": "minute",
+    "raw": "11/30/26 5:00",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 0.1,
+   "nature_raw": "Harassment; Simple Assault; Theft; Domestic Violence; Stalking",
+   "categories": [
+    "Harassment",
+    "Simple assault",
+    "Theft",
+    "Domestic violence",
+    "Stalking"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "Student reported to RUPD that their cell phone was taken and they were harassed and assaulted by another student.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Edgewood Park Apts./ Chestnut Hall/ Campus",
+   "disposition_raw": "Closed; Reporting party provided with resources and citizen's complaint info.; Addressed by University Department; TRO Issued",
+   "disposition_flags": [
+    "closed",
+    "rp_provided_resources",
+    "rp_referred_to_complaint",
+    "referred_university",
+    "tro_issued"
+   ],
+   "disposition_amended": false,
+   "month": "November 2026",
+   "month_key": "2026-11",
+   "school_year": "2026-27",
+   "occurred_month": "November 2026",
+   "occurred_month_key": "2026-11",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -24089,7 +25547,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-06",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -24195,7 +25653,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -24245,11 +25703,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -24298,11 +25756,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -24356,7 +25814,61 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "f43f83b95381b01c",
+   "case_number": "GPD 26-040058",
+   "agencies": [
+    "GPD"
+   ],
+   "reported": {
+    "value": "2026-12-01T11:12:00",
+    "precision": "minute",
+    "raw": "12/1/26 11:12",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-11-03T04:07:00",
+    "precision": "minute",
+    "raw": "11/3/26 4:07",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 679.08,
+   "nature_raw": "Resisting Arrest; Obstruction",
+   "categories": [
+    "Resisting arrest",
+    "Obstruction"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "GPD arrested a student for Resisting Arrest and Obstruction.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "N. Main St./ Carpenter St.",
+   "disposition_raw": "Glassboro Police Case; Subject arrested",
+   "disposition_flags": [
+    "glassboro_pd",
+    "arrested"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "November 2026",
+   "occurred_month_key": "2026-11",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-03",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -24406,11 +25918,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": []
   },
   {
@@ -24462,7 +25974,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-21",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -24516,7 +26028,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -24569,7 +26081,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -24676,7 +26188,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -24729,7 +26241,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -24782,7 +26294,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -24890,7 +26402,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -24942,7 +26454,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-13",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -24993,11 +26505,11 @@
    "occurred_month_key": "2026-08",
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
-   "status": "active",
+   "status": "source_removed",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-30",
-   "missing_since": "",
+   "missing_since": "2026-12-03",
    "flags": [
     "near_duplicate"
    ]
@@ -25053,7 +26565,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-15",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -25106,7 +26618,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-02",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -25158,7 +26670,7 @@
    "status": "active",
    "revision": 3,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -25211,7 +26723,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-04",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -25263,7 +26775,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-30",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -25317,7 +26829,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-22",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -25370,7 +26882,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -25424,7 +26936,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -25477,7 +26989,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-02",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   },
@@ -25583,7 +27095,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-04",
    "missing_since": "",
    "flags": []
   }
@@ -31028,6 +32540,882 @@
    "incident_uid": "74c44a7870cc1246",
    "nature": "Defiant Trespassing",
    "observed_date": "2026-11-25"
+  },
+  {
+   "change_type": "superseded_identity",
+   "incident_uid": "3b20620b8004ecbb",
+   "new_case_number": "RUPD 26-036438, 26-036460 CAD/ CSA 98032",
+   "new_date_reported": "11/2/26 23:28",
+   "observed_date": "2026-12-03",
+   "old_case_number": "RUPD 26-036438, 26-036460/ CSA 98032",
+   "old_date_reported": "11/2/26 23:28",
+   "superseded_by": "daed217688e7a47b"
+  },
+  {
+   "case_number": "RUPD 26-038530",
+   "change_type": "amended",
+   "cosmetic": false,
+   "field": "nature_raw",
+   "incident_uid": "6c6ae16b895eb245",
+   "new": "Defiant Trespassing; Possession of open container of alcohol",
+   "observed_date": "2026-12-03",
+   "old": "Defiant Trespassing"
+  },
+  {
+   "case_number": "RUPD 26-038530",
+   "change_type": "amended",
+   "cosmetic": false,
+   "field": "narrative_raw",
+   "incident_uid": "6c6ae16b895eb245",
+   "new": "RUPD arrested a previously banned non-student for being present on campus and possession of an open alcohol container.",
+   "observed_date": "2026-12-03",
+   "old": "RUPD arrested a previously banned non-student for being present on campus."
+  },
+  {
+   "case_number": "RUPD 26-038530",
+   "change_type": "amended",
+   "cosmetic": false,
+   "field": "location_raw",
+   "incident_uid": "6c6ae16b895eb245",
+   "new": "Outside of Edgewood Park Apts.",
+   "observed_date": "2026-12-03",
+   "old": "Lot B"
+  },
+  {
+   "case_number": "RUPD 26-039013",
+   "change_type": "amended",
+   "cosmetic": false,
+   "field": "narrative_raw",
+   "incident_uid": "b984adfbf312bfdf",
+   "new": "A non-student damaged a handrail while doing parkour.",
+   "observed_date": "2026-12-03",
+   "old": "A non-student damaged a handrail while skateboarding."
+  },
+  {
+   "case_number": "RUPD 26-039013",
+   "change_type": "amended",
+   "cosmetic": false,
+   "field": "disposition_raw",
+   "incident_uid": "b984adfbf312bfdf",
+   "new": "Open/Active; Disposition updated; Closed; No further action",
+   "observed_date": "2026-12-03",
+   "old": "Open/Active"
+  },
+  {
+   "case_number": "RUPD 26-037236",
+   "change_type": "amended",
+   "cosmetic": false,
+   "field": "date_occurred_raw",
+   "incident_uid": "c45ab5e2a55b4943",
+   "new": "11/9/26 18:00",
+   "observed_date": "2026-12-03",
+   "old": "11/9/26 23:03"
+  },
+  {
+   "case_number": "RUPD 26-036366",
+   "change_type": "amended",
+   "cosmetic": false,
+   "field": "disposition_raw",
+   "incident_uid": "e47a29a6cc6820bc",
+   "new": "Open/Active; Disposition updated; Closed; Referred to University Department",
+   "observed_date": "2026-12-03",
+   "old": "Open/Active"
+  },
+  {
+   "case_number": "CSA 88476",
+   "change_type": "missing",
+   "confirmations": 1,
+   "incident_uid": "e9f04dea778e0fef",
+   "missing_since": "2026-12-03",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "RUPD 26-037874",
+   "change_type": "amended",
+   "cosmetic": false,
+   "field": "disposition_raw",
+   "incident_uid": "f0b071bbe0fffe26",
+   "new": "Open/Active; Disposition updated; Closed; Property located; Unfounded by officer",
+   "observed_date": "2026-12-03",
+   "old": "Open/Active"
+  },
+  {
+   "case_number": "RUPD 26-036438, 26-036460 CAD/ CSA 98032",
+   "change_type": "added",
+   "date_reported": "11/2/26 23:28",
+   "incident_uid": "daed217688e7a47b",
+   "nature": "Harassment; Domestic Violence; Stalking",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "GEN 89975",
+   "change_type": "added",
+   "date_reported": "11/20/26 13:19",
+   "incident_uid": "1dd4f2ebcd23944e",
+   "nature": "Harassment; Domestic Violence; Stalking",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "CSA 90143/ GEN 90145/ RUPD 26-039121",
+   "change_type": "added",
+   "date_reported": "11/25/26 9:21",
+   "incident_uid": "257e9a26ea8b2c4b",
+   "nature": "Harassment",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "RUPD 26-039115",
+   "change_type": "added",
+   "date_reported": "11/25/26 10:26",
+   "incident_uid": "ae9654d6b11b98ff",
+   "nature": "Defiant Trespassing; Obstruction; Hindering Apprehension; Possession of a False ID",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "RUPD 26-039143",
+   "change_type": "added",
+   "date_reported": "11/25/26 18:33",
+   "incident_uid": "10109e9d8c267e33",
+   "nature": "Theft",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "RUPD 26-039358",
+   "change_type": "added",
+   "date_reported": "11/28/26 14:09",
+   "incident_uid": "2faf0a35f94ea01e",
+   "nature": "Motor Vehicle Theft (Electric Scooter)",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "RUPD 26-039532 CAD, 26-039573/ CSA 90285/ GEN 90382",
+   "change_type": "added",
+   "date_reported": "11/30/26 5:06",
+   "incident_uid": "f13976fed6f7aa29",
+   "nature": "Harassment; Simple Assault; Theft; Domestic Violence; Stalking",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "RUPD 26-039576",
+   "change_type": "added",
+   "date_reported": "11/30/26 12:33",
+   "incident_uid": "cf543f844b56c675",
+   "nature": "Theft",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "GPD 26-040519",
+   "change_type": "added",
+   "date_reported": "12/1/26 11:12",
+   "incident_uid": "3b3cf3d85a25722a",
+   "nature": "Public urination",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "GPD 26-040058",
+   "change_type": "added",
+   "date_reported": "12/1/26 11:12",
+   "incident_uid": "f43f83b95381b01c",
+   "nature": "Resisting Arrest; Obstruction",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "GPD 26-039799",
+   "change_type": "added",
+   "date_reported": "12/1/26 11:12",
+   "incident_uid": "e258008b9870b638",
+   "nature": "Possession of open container of alcohol",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "GPD 26-039794",
+   "change_type": "added",
+   "date_reported": "12/1/26 11:12",
+   "incident_uid": "2d76b005faaea0b8",
+   "nature": "Possession of open container of alcohol",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "GPD 26-039788",
+   "change_type": "added",
+   "date_reported": "12/1/26 11:12",
+   "incident_uid": "6842224281f39c7e",
+   "nature": "Possession of open container of alcohol",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "GPD 26-039658",
+   "change_type": "added",
+   "date_reported": "12/1/26 11:12",
+   "incident_uid": "69cf527ec42ff660",
+   "nature": "Providing false ID; Hindering apprehension",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "GPD 26-039527",
+   "change_type": "added",
+   "date_reported": "12/1/26 11:12",
+   "incident_uid": "b0bce82a3cdccfec",
+   "nature": "Possession of open container of alcohol; Hindering apprehension",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "GPD 26-039499",
+   "change_type": "added",
+   "date_reported": "12/1/26 11:12",
+   "incident_uid": "de885f72abafc152",
+   "nature": "Possession of open container of alcohol",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "GPD 26-039490",
+   "change_type": "added",
+   "date_reported": "12/1/26 11:12",
+   "incident_uid": "10eb2f96ddc542dc",
+   "nature": "Possession of open container of alcohol",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "GPD 26-039488",
+   "change_type": "added",
+   "date_reported": "12/1/26 11:12",
+   "incident_uid": "d05b95216343cc00",
+   "nature": "Public urination",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "GPD 26-039485",
+   "change_type": "added",
+   "date_reported": "12/1/26 11:12",
+   "incident_uid": "dbbf0daf2b5aaeca",
+   "nature": "Possession of open container of alcohol",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "GPD 26-038865",
+   "change_type": "added",
+   "date_reported": "12/1/26 11:12",
+   "incident_uid": "d2fbc1cf4720018e",
+   "nature": "Littering",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "GPD 26-041213",
+   "change_type": "added",
+   "date_reported": "12/1/26 11:34",
+   "incident_uid": "283bdd1baaad1cbe",
+   "nature": "Possession of open container of alcohol",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "GPD 26-040515",
+   "change_type": "added",
+   "date_reported": "12/1/26 11:34",
+   "incident_uid": "b66abd01adf04f64",
+   "nature": "Possession of open container of alcohol",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "GPD 26-041982",
+   "change_type": "added",
+   "date_reported": "12/1/26 11:55",
+   "incident_uid": "ba9742cd58128ad6",
+   "nature": "Public urination",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "GPD 26-033674/ RUPD 26-029694 CAD",
+   "change_type": "added",
+   "date_reported": "12/1/26 14:08",
+   "incident_uid": "342659228c570e73",
+   "nature": "Disorderly conduct",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "RUPD 26-039756",
+   "change_type": "added",
+   "date_reported": "12/1/26 20:02",
+   "incident_uid": "442bcc589876389b",
+   "nature": "Possession of open container of alcohol",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "GPD 26-036104",
+   "change_type": "added",
+   "date_reported": "10/15/26 11:08",
+   "incident_uid": "e211377f51c6318b",
+   "nature": "DWI",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "CSA 88476",
+   "change_type": "added",
+   "date_reported": "10/23/26 20:27",
+   "incident_uid": "5fee00aa4945b23d",
+   "nature": "Criminal mischief",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "RUPD 26-035208",
+   "change_type": "added",
+   "date_reported": "10/24/26 17:51",
+   "incident_uid": "0c6c49ea7e260503",
+   "nature": "Motor Vehicle Theft (Electric Scooter)",
+   "observed_date": "2026-12-03"
+  },
+  {
+   "case_number": "RUPD 26-024622",
+   "change_type": "source_removed",
+   "date_reported": "8/2/26 1:47",
+   "incident_uid": "0069c4b6ffb1eecd",
+   "last_known_disposition": "Closed; Subjects Issued Summons",
+   "nature": "Disorderly Conduct",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "GPD 26-026298",
+   "change_type": "source_removed",
+   "date_reported": "8/5/26 9:37",
+   "incident_uid": "066a0c09da67546e",
+   "last_known_disposition": "Closed; Subjects Issued Summons",
+   "nature": "Curfew, Failing to Supervise Minors",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "CSA 85780",
+   "change_type": "source_removed",
+   "date_reported": "8/30/26 23:38",
+   "incident_uid": "0c4a0e9221799b7a",
+   "last_known_disposition": "Incident not reported to RUPD; Addressed by University Department",
+   "nature": "Sex Offense-Rape",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-027429",
+   "change_type": "source_removed",
+   "date_reported": "8/28/26 0:26",
+   "incident_uid": "1249965b727bc0e2",
+   "last_known_disposition": "Closed; Subject Issued Summons",
+   "nature": "Alcohol Violation (Open container)",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-024621",
+   "change_type": "source_removed",
+   "date_reported": "8/2/26 1:27",
+   "incident_uid": "21e3a71a83c9ffbe",
+   "last_known_disposition": "Closed; Subject Issued Summons",
+   "nature": "Possession of open container of CDS (Prohibited Drug) in a vehicle",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-026345",
+   "change_type": "source_removed",
+   "date_reported": "8/18/26 2:32",
+   "incident_uid": "3f9672aa0597f877",
+   "last_known_disposition": "Closed; Subject issued summons and trespass notice.",
+   "nature": "Defiant Trespassing",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-027580",
+   "change_type": "source_removed",
+   "date_reported": "8/29/26 0:44",
+   "incident_uid": "407c52c37a85883b",
+   "last_known_disposition": "Closed; Subject Arrested",
+   "nature": "Disorderly Conduct",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "GPD 26-027986",
+   "change_type": "source_removed",
+   "date_reported": "8/5/26 9:37",
+   "incident_uid": "4654bb95367a07a0",
+   "last_known_disposition": "Closed; Subject Issued Summons",
+   "nature": "Disorderly Conduct",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-027699",
+   "change_type": "source_removed",
+   "date_reported": "8/30/26 1:42",
+   "incident_uid": "4d67f54b17735684",
+   "last_known_disposition": "Closed; Subject Arrested",
+   "nature": "Possession of open container of CDS (Illegal Drug) in a vehicle; Possession of open container of Alcohol in a vehicle; DWI; Obstruction",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-027692",
+   "change_type": "source_removed",
+   "date_reported": "8/30/26 0:17",
+   "incident_uid": "585eed22736dc51a",
+   "last_known_disposition": "Closed; Subject Issued Summons",
+   "nature": "Public Urination",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-026496",
+   "change_type": "source_removed",
+   "date_reported": "8/19/26 7:29",
+   "incident_uid": "58eaf75a4527e1c9",
+   "last_known_disposition": "Closed; Subject issued trespass warning.",
+   "nature": "Trespassing",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-027120",
+   "change_type": "source_removed",
+   "date_reported": "8/25/26 2:07",
+   "incident_uid": "5dad49a78f16ab55",
+   "last_known_disposition": "Closed; Subject Arrested",
+   "nature": "Possession of open container of CDS (Illegal Drug) in a vehicle; DWI",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "GPD 26-029134",
+   "change_type": "source_removed",
+   "date_reported": "8/25/26 10:46",
+   "incident_uid": "5f73707e43356f10",
+   "last_known_disposition": "Glassboro Police Case; Closed; Subject Issued Summons",
+   "nature": "Public urination",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-027573",
+   "change_type": "source_removed",
+   "date_reported": "8/29/26 0:50",
+   "incident_uid": "670383b41ed03828",
+   "last_known_disposition": "Closed; Subject Arrested",
+   "nature": "Possession of open container of alcohol in a vehicle; DWI",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "GPD 26-027033",
+   "change_type": "source_removed",
+   "date_reported": "8/5/26 9:37",
+   "incident_uid": "6c0ba61ca39b0644",
+   "last_known_disposition": "Closed; Subject Arrested",
+   "nature": "Alcohol Violation (DWI)",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-026778",
+   "change_type": "source_removed",
+   "date_reported": "8/21/26 22:49",
+   "incident_uid": "7c296a9a1cc0eac7",
+   "last_known_disposition": "Closed; Subject Arrested",
+   "nature": "Weapons Law Violation; Obstruction; Public Urination",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-026716",
+   "change_type": "source_removed",
+   "date_reported": "8/21/26 13:10",
+   "incident_uid": "840537ba9c6c245a",
+   "last_known_disposition": "Closed; Subject issued summons and trespass notice.",
+   "nature": "Defiant Trespassing",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-026034",
+   "change_type": "source_removed",
+   "date_reported": "8/15/26 0:17",
+   "incident_uid": "864bab2182eae93f",
+   "last_known_disposition": "Closed; Subject Arrested",
+   "nature": "Alcohol Violations (Open Container in Vehicle, DWI)",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-024791",
+   "change_type": "source_removed",
+   "date_reported": "8/4/26 1:06",
+   "incident_uid": "872b4a4c0e1ebada",
+   "last_known_disposition": "Closed; Subject Arrested",
+   "nature": "Defiant Trespassing",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "CSA 85272",
+   "change_type": "source_removed",
+   "date_reported": "8/14/26 23:37",
+   "incident_uid": "8995e62fade2047b",
+   "last_known_disposition": "Incident not reported to RUPD; Addressed by University Department",
+   "nature": "Harassment",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-027651, 26-027668/ CSA 85740",
+   "change_type": "source_removed",
+   "date_reported": "8/29/26 15:52",
+   "incident_uid": "8b956cacb0614c24",
+   "last_known_disposition": "Closed; Subject Arrested",
+   "nature": "Weapons Law Violation",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-026280",
+   "change_type": "source_removed",
+   "date_reported": "8/21/26 13:48",
+   "incident_uid": "979161cbc1341104",
+   "last_known_disposition": "Closed; Subject issued summons and trespass notice.",
+   "nature": "Defiant Trespassing",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-026882",
+   "change_type": "source_removed",
+   "date_reported": "8/22/26 23:44",
+   "incident_uid": "999269bc7c1407d9",
+   "last_known_disposition": "Closed; Subject Arrested",
+   "nature": "Alcohol Violations (Open Container in Vehicle, DWI)",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-027789",
+   "change_type": "source_removed",
+   "date_reported": "8/30/26 19:57",
+   "incident_uid": "a291cb782cb2ec30",
+   "last_known_disposition": "Open/Active; Disposition updated- Closed; Victim declined to pursue",
+   "nature": "Fraud",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "CSA 85685",
+   "change_type": "source_removed",
+   "date_reported": "8/27/26 18:03",
+   "incident_uid": "a3400bc06c85a4cd",
+   "last_known_disposition": "Incident not reported to RUPD; Addressed by University Department",
+   "nature": "Domestic Violence (Roommates); Harassment",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-027241",
+   "change_type": "source_removed",
+   "date_reported": "8/26/26 9:08",
+   "incident_uid": "b3324b9f369c1a4b",
+   "last_known_disposition": "Open/Active; Disposition updated/Inactive",
+   "nature": "Theft",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-027893/ CSA 85925",
+   "change_type": "source_removed",
+   "date_reported": "8/31/26 11:57",
+   "incident_uid": "bc286bd50828a077",
+   "last_known_disposition": "Closed; Reporting party declined police involvement; Addressed by University Department",
+   "nature": "Domestic Violence (Roommates); Harassment",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-027351",
+   "change_type": "source_removed",
+   "date_reported": "8/27/26 11:35",
+   "incident_uid": "bea470a54c14f677",
+   "last_known_disposition": "Open/Active; Updated - Property recovered",
+   "nature": "Motor Vehicle Theft; Attempted theft of property",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "GPD 26-027610",
+   "change_type": "source_removed",
+   "date_reported": "8/5/26 9:37",
+   "incident_uid": "c15cddb34f1c5e97",
+   "last_known_disposition": "Closed; Subject Arrested",
+   "nature": "Fugitive from Justice",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-024615",
+   "change_type": "source_removed",
+   "date_reported": "8/1/26 22:51",
+   "incident_uid": "d004fda474be3d9c",
+   "last_known_disposition": "Closed; Subject Arrested",
+   "nature": "Alcohol Violation (DWI)",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-027432",
+   "change_type": "source_removed",
+   "date_reported": "8/28/26 1:04",
+   "incident_uid": "d12c2074773aade0",
+   "last_known_disposition": "Closed; Subject Issued Summons",
+   "nature": "Alcohol Violation (Open container)",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-026512",
+   "change_type": "source_removed",
+   "date_reported": "8/19/26 11:16",
+   "incident_uid": "d438db24ccf76e73",
+   "last_known_disposition": "Property recovered; Closed; Subject issued summons",
+   "nature": "Theft; Criminal Mischief; Defiant Trespassing",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-027392",
+   "change_type": "source_removed",
+   "date_reported": "8/27/26 18:43",
+   "incident_uid": "d561e0ff3962f626",
+   "last_known_disposition": "Open/Active; Disposition updated/Inactive",
+   "nature": "Theft",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-025482",
+   "change_type": "source_removed",
+   "date_reported": "8/9/26 21:06",
+   "incident_uid": "d9d8b2748eca95b6",
+   "last_known_disposition": "Closed; Subject Arrested",
+   "nature": "Alcohol Violation (DWI)",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-025866",
+   "change_type": "source_removed",
+   "date_reported": "8/13/26 10:47",
+   "incident_uid": "dc53e3123345f030",
+   "last_known_disposition": "Closed; Subjects issued trespass warnings.",
+   "nature": "Domestic Violence",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "CSA 85573",
+   "change_type": "source_removed",
+   "date_reported": "8/25/26 13:13",
+   "incident_uid": "e5e7dbc3a3427513",
+   "last_known_disposition": "Incident not reported to RUPD; Addressed by University Department",
+   "nature": "Domestic Violence; Stalking",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-025149",
+   "change_type": "source_removed",
+   "date_reported": "8/7/26 0:04",
+   "incident_uid": "e73304ea4ebf8292",
+   "last_known_disposition": "Closed; Subject Arrested",
+   "nature": "Alcohol Violation (DWI), Possession of CDS (Illegal Drug)",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-027907/ CSA 85852, 85936",
+   "change_type": "source_removed",
+   "date_reported": "8/31/26 15:00",
+   "incident_uid": "eaf72c98ce5f32a0",
+   "last_known_disposition": "Open/Active; Disposition updated/Inactive",
+   "nature": "Theft",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-026015",
+   "change_type": "source_removed",
+   "date_reported": "8/14/26 20:13",
+   "incident_uid": "f284102436c3d603",
+   "last_known_disposition": "Closed; Subject Arrested",
+   "nature": "Defiant Trespassing",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-027490",
+   "change_type": "source_removed",
+   "date_reported": "8/28/26 10:35",
+   "incident_uid": "f28c80a1af6c6fbd",
+   "last_known_disposition": "Closed; Property recovered",
+   "nature": "Motor Vehicle Theft (Electric Scooter)",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-025885",
+   "change_type": "source_removed",
+   "date_reported": "8/13/26 15:28",
+   "incident_uid": "f4cfab572d5f9c6f",
+   "last_known_disposition": "Closed; Subjects issued trespass warnings.",
+   "nature": "Disorderly Conduct",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "RUPD 26-026280",
+   "change_type": "source_removed",
+   "date_reported": "8/17/26 10:38",
+   "incident_uid": "fb68dbd077c52277",
+   "last_known_disposition": "Closed; Subject issued summons and trespass notice.",
+   "nature": "Defiant Trespassing",
+   "observed_date": "2026-12-03",
+   "previous_status": "active",
+   "removal_mechanism": "file_repurposed",
+   "source_file_id": "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts",
+   "source_month": "August 2026"
+  },
+  {
+   "case_number": "CSA 88476",
+   "change_type": "missing",
+   "confirmations": 2,
+   "incident_uid": "e9f04dea778e0fef",
+   "missing_since": "2026-12-03",
+   "observed_date": "2026-12-04"
   }
  ],
  "quality": {
@@ -31072,6 +33460,12 @@
     "uid": "1b10ff307361190c",
     "case_number": "CSA 87673",
     "raw": "9/2/26 Unk.",
+    "precision": "day"
+   },
+   {
+    "uid": "1dd4f2ebcd23944e",
+    "case_number": "GEN 89975",
+    "raw": "10/12/26 Unk.",
     "precision": "day"
    },
    {
@@ -31388,59 +33782,59 @@
   "categories": [
    {
     "value": "Alcohol violation",
-    "count": 135
+    "count": 146
    },
    {
     "value": "Theft",
-    "count": 52
+    "count": 55
    },
    {
     "value": "Trespassing",
-    "count": 34
+    "count": 35
    },
    {
     "value": "Motor vehicle theft",
-    "count": 33
+    "count": 35
    },
    {
     "value": "Harassment",
-    "count": 31
+    "count": 34
    },
    {
     "value": "DWI",
-    "count": 31
+    "count": 32
    },
    {
     "value": "Criminal mischief",
-    "count": 30
+    "count": 31
    },
    {
     "value": "Disorderly conduct",
-    "count": 28
-   },
-   {
-    "value": "Simple assault",
-    "count": 28
+    "count": 29
    },
    {
     "value": "Domestic violence",
-    "count": 27
+    "count": 29
+   },
+   {
+    "value": "Simple assault",
+    "count": 29
    },
    {
     "value": "Obstruction",
-    "count": 22
+    "count": 26
    },
    {
     "value": "Littering",
-    "count": 21
+    "count": 22
+   },
+   {
+    "value": "Public urination",
+    "count": 19
    },
    {
     "value": "Sex offense",
     "count": 18
-   },
-   {
-    "value": "Public urination",
-    "count": 16
    },
    {
     "value": "Drug offense",
@@ -31448,7 +33842,11 @@
    },
    {
     "value": "Stalking",
-    "count": 10
+    "count": 12
+   },
+   {
+    "value": "Resisting arrest",
+    "count": 7
    },
    {
     "value": "Terroristic threats",
@@ -31456,10 +33854,6 @@
    },
    {
     "value": "Failure to supervise a minor",
-    "count": 6
-   },
-   {
-    "value": "Resisting arrest",
     "count": 6
    },
    {
@@ -31471,16 +33865,16 @@
     "count": 5
    },
    {
+    "value": "Providing false identification",
+    "count": 5
+   },
+   {
     "value": "Weapons offense",
     "count": 5
    },
    {
     "value": "Sextortion",
     "count": 4
-   },
-   {
-    "value": "Providing false identification",
-    "count": 3
    },
    {
     "value": "Assault on an officer",
@@ -31534,7 +33928,7 @@
   "school_years": [
    {
     "value": "2026-27",
-    "count": 427
+    "count": 454
    },
    {
     "value": "2025-26",
@@ -31544,7 +33938,7 @@
   "campuses": [
    {
     "value": "Glassboro",
-    "count": 455
+    "count": 482
    },
    {
     "value": "Rowan-Virtua SOM (Stratford)",
@@ -31558,7 +33952,7 @@
   "months": [
    {
     "value": "October 2026",
-    "count": 192
+    "count": 195
    },
    {
     "value": "September 2026",
@@ -31566,7 +33960,7 @@
    },
    {
     "value": "November 2026",
-    "count": 83
+    "count": 90
    },
    {
     "value": "August 2026",
@@ -31575,6 +33969,10 @@
    {
     "value": "July 2026",
     "count": 23
+   },
+   {
+    "value": "December 2026",
+    "count": 17
    },
    {
     "value": "June 2026",
@@ -31588,7 +33986,7 @@
    },
    {
     "value": "N. Main St./ Carpenter St.",
-    "count": 22
+    "count": 23
    },
    {
     "value": "Outside of Holly Pointe Commons",
@@ -31599,16 +33997,16 @@
     "count": 18
    },
    {
+    "value": "Carpenter St.",
+    "count": 18
+   },
+   {
     "value": "On-Campus Residential Housing",
     "count": 17
    },
    {
-    "value": "Carpenter St.",
-    "count": 17
-   },
-   {
     "value": "Campus",
-    "count": 13
+    "count": 14
    },
    {
     "value": "Carpenter St./ Normal Blvd.",
@@ -31635,11 +34033,11 @@
     "count": 6
    },
    {
-    "value": "Carpenter St./ Williamsburg Ct.",
-    "count": 5
+    "value": "Rowan Blvd./ Victoria St.",
+    "count": 6
    },
    {
-    "value": "Rowan Blvd./ Victoria St.",
+    "value": "Carpenter St./ Williamsburg Ct.",
     "count": 5
    },
    {
@@ -31659,7 +34057,15 @@
     "count": 4
    },
    {
+    "value": "Outside of Student Center",
+    "count": 4
+   },
+   {
     "value": "Lot O",
+    "count": 4
+   },
+   {
+    "value": "N. Main St./ Victoria St.",
     "count": 4
    },
    {
@@ -31667,11 +34073,11 @@
     "count": 4
    },
    {
-    "value": "Outside of Mimosa Hall",
+    "value": "Outside of Rowan Blvd. Apts.",
     "count": 4
    },
    {
-    "value": "Lot B",
+    "value": "Outside of Mimosa Hall",
     "count": 4
    },
    {
@@ -31683,11 +34089,23 @@
     "count": 4
    },
    {
+    "value": "Outside of Chestnut Hall",
+    "count": 3
+   },
+   {
+    "value": "E. New St./ Academy St.",
+    "count": 3
+   },
+   {
+    "value": "State St./ E. New St.",
+    "count": 3
+   },
+   {
     "value": "Mimosa Hall",
     "count": 3
    },
    {
-    "value": "N. Main St./ Victoria St.",
+    "value": "E. New St./ N. Main St.",
     "count": 3
    },
    {
@@ -31695,7 +34113,19 @@
     "count": 3
    },
    {
+    "value": "Lot B",
+    "count": 3
+   },
+   {
+    "value": "Carpenter St./ N. Main St.",
+    "count": 3
+   },
+   {
     "value": "N. Main St./E. New St.",
+    "count": 3
+   },
+   {
+    "value": "Outside of Edgewood Park Apts.",
     "count": 3
    },
    {
@@ -31703,15 +34133,11 @@
     "count": 3
    },
    {
+    "value": "Mullica Hall",
+    "count": 3
+   },
+   {
     "value": "Chamberlain Student Center",
-    "count": 3
-   },
-   {
-    "value": "Outside of Student Center",
-    "count": 3
-   },
-   {
-    "value": "Outside of Rowan Blvd. Apts.",
     "count": 3
    },
    {
@@ -31720,10 +34146,6 @@
    },
    {
     "value": "223 W. High St. Apts.",
-    "count": 2
-   },
-   {
-    "value": "State St./ E. New St.",
     "count": 2
    },
    {
@@ -31755,10 +34177,6 @@
     "count": 2
    },
    {
-    "value": "57 N. Main St. Apts./ Mick Dr. parking garage",
-    "count": 2
-   },
-   {
     "value": "57 N. Main St. Apts.",
     "count": 2
    },
@@ -31775,11 +34193,11 @@
     "count": 2
    },
    {
-    "value": "Carpenter St./ N. Main St.",
+    "value": "Carpenter St./  Campus Ter.",
     "count": 2
    },
    {
-    "value": "Carpenter St./  Campus Ter.",
+    "value": "Chestnut Hall lot",
     "count": 2
    },
    {
@@ -31795,19 +34213,11 @@
     "count": 2
    },
    {
-    "value": "Outside of Edgewood Park Apts.",
+    "value": "Bulldog Way/ Victoria St.",
     "count": 2
    },
    {
     "value": "Whitney Ave.",
-    "count": 2
-   },
-   {
-    "value": "Outside of Chestnut Hall",
-    "count": 2
-   },
-   {
-    "value": "E. New St./ N. Main St.",
     "count": 2
    },
    {
@@ -31839,11 +34249,11 @@
     "count": 2
    },
    {
-    "value": "Mullica Hall",
+    "value": "Science Hall",
     "count": 2
    },
    {
-    "value": "Science Hall",
+    "value": "57 N. Main St. Apts./ Mick Dr. parking garage",
     "count": 2
    },
    {
@@ -31911,6 +34321,10 @@
     "count": 1
    },
    {
+    "value": "Edgewood Park Apts.",
+    "count": 1
+   },
+   {
     "value": "Glassboro Town Square",
     "count": 1
    },
@@ -31923,11 +34337,19 @@
     "count": 1
    },
    {
+    "value": "Robinson Hall",
+    "count": 1
+   },
+   {
     "value": "114 Victoria St. Fitness Center",
     "count": 1
    },
    {
     "value": "230 Victoria St. Apts./via phone",
+    "count": 1
+   },
+   {
+    "value": "Carpenter St./ Wilson Ave.",
     "count": 1
    },
    {
@@ -32023,10 +34445,6 @@
     "count": 1
    },
    {
-    "value": "Bulldog Way/ Victoria St.",
-    "count": 1
-   },
-   {
     "value": "200 Redmond Ave.",
     "count": 1
    },
@@ -32076,6 +34494,10 @@
    },
    {
     "value": "Outside of Campbell Library",
+    "count": 1
+   },
+   {
+    "value": "Williamsburg Ct./ Carpenter St.",
     "count": 1
    },
    {
@@ -32215,10 +34637,6 @@
     "count": 1
    },
    {
-    "value": "Chestnut Hall lot",
-    "count": 1
-   },
-   {
     "value": "Outside of Edgewood Parks Apts.",
     "count": 1
    },
@@ -32244,6 +34662,10 @@
    },
    {
     "value": "Richard Wackar Stadium",
+    "count": 1
+   },
+   {
+    "value": "Chestnut Hall-1 Lot",
     "count": 1
    },
    {
@@ -32287,6 +34709,10 @@
     "count": 1
    },
    {
+    "value": "Victoria St./ Bulldog Way",
+    "count": 1
+   },
+   {
     "value": "Rowan Blvd./ Mullica Hill Rd.",
     "count": 1
    },
@@ -32319,6 +34745,10 @@
     "count": 1
    },
    {
+    "value": "Student Center",
+    "count": 1
+   },
+   {
     "value": "Campus Ter./ Carpenter St.",
     "count": 1
    },
@@ -32328,6 +34758,10 @@
    },
    {
     "value": "Redmond Ave./ Whitney Ave.",
+    "count": 1
+   },
+   {
+    "value": "Victoria St./ N. Main St.",
     "count": 1
    },
    {
@@ -32363,6 +34797,10 @@
     "count": 1
    },
    {
+    "value": "Carpenter St./ Campus Terrace",
+    "count": 1
+   },
+   {
     "value": "Business Hall",
     "count": 1
    },
@@ -32388,6 +34826,10 @@
    },
    {
     "value": "W. High St.",
+    "count": 1
+   },
+   {
+    "value": "Edgewood Park Apts./ Chestnut Hall/ Campus",
     "count": 1
    },
    {
@@ -32437,28 +34879,28 @@
   ],
   "disposition_flags": [
    {
-    "value": "closed",
-    "count": 203
+    "value": "summons_issued",
+    "count": 212
    },
    {
-    "value": "summons_issued",
-    "count": 197
+    "value": "closed",
+    "count": 210
    },
    {
     "value": "glassboro_pd",
-    "count": 156
+    "count": 173
    },
    {
     "value": "arrested",
-    "count": 89
+    "count": 93
    },
    {
     "value": "open_active",
-    "count": 51
+    "count": 52
    },
    {
     "value": "referred_university",
-    "count": 40
+    "count": 44
    },
    {
     "value": "trespass_notice",
@@ -32470,27 +34912,27 @@
    },
    {
     "value": "rp_declined",
-    "count": 27
+    "count": 28
    },
    {
     "value": "not_reported_to_rupd",
-    "count": 25
+    "count": 27
    },
    {
     "value": "property_recovered",
-    "count": 15
+    "count": 16
    },
    {
     "value": "rp_referred_to_complaint",
-    "count": 12
+    "count": 13
    },
    {
     "value": "tro_issued",
-    "count": 6
+    "count": 7
    },
    {
     "value": "unfounded",
-    "count": 4
+    "count": 5
    },
    {
     "value": "juvenile_involved",
@@ -32501,11 +34943,15 @@
     "count": 4
    },
    {
+    "value": "no_further_action",
+    "count": 3
+   },
+   {
     "value": "rp_unresponsive",
     "count": 2
    },
    {
-    "value": "no_further_action",
+    "value": "rp_provided_resources",
     "count": 2
    },
    {
@@ -32543,46 +34989,46 @@
    {
     "value": "unsolved",
     "count": 1
-   },
-   {
-    "value": "rp_provided_resources",
-    "count": 1
    }
   ],
   "agencies": [
    {
     "value": "RUPD",
-    "count": 280
+    "count": 289
    },
    {
     "value": "GPD",
-    "count": 160
+    "count": 177
    },
    {
     "value": "CSA",
-    "count": 76
+    "count": 79
    },
    {
     "value": "GEN",
-    "count": 11
+    "count": 14
    }
   ],
   "statuses": [
    {
     "value": "active",
-    "count": 423
+    "count": 407
    },
    {
     "value": "source_removed",
-    "count": 37
+    "count": 79
    },
    {
     "value": "superseded",
-    "count": 13
+    "count": 14
    },
    {
     "value": "withdrawn",
     "count": 4
+   },
+   {
+    "value": "missing",
+    "count": 1
    }
   ]
  },
@@ -32850,6 +35296,16 @@
   {
    "date": "2026-11-30",
    "summary": "+0 added, 0 amended, 0 missing, 0 withdrawn, 0 source-removed, 0 reappeared, 0 superseded",
+   "alarms": 1
+  },
+  {
+   "date": "2026-12-03",
+   "summary": "+0 added, 0 amended, 0 missing, 0 withdrawn, 42 source-removed, 0 reappeared, 0 superseded",
+   "alarms": 2
+  },
+  {
+   "date": "2026-12-04",
+   "summary": "+0 added, 0 amended, 1 missing, 0 withdrawn, 0 source-removed, 0 reappeared, 0 superseded",
    "alarms": 1
   }
  ]
