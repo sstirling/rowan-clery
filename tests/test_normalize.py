@@ -1312,3 +1312,62 @@ def test_the_three_tokens_that_broke_the_2026_12_03_run(category_map, dispositio
         "referred_university",
         "tro_issued",
     }
+
+
+def test_the_token_that_broke_the_2026_12_05_run(category_map):
+    """One Nature token, on a row the 2026-12-03 fix had already touched.
+
+    Rowan amended RUPD 26-039115 two days after it was first mapped, PREPENDING an
+    offense to the Nature cell. The amendment carries no "Nature updated" marker, so
+    this is additive: every category the row already had must survive alongside the new
+    one. Reading it as a reclassification would drop four offenses, including the
+    false-ID count added on 2026-12-03.
+    """
+    # The eighth spelling of the open-container drug token, differing from
+    # "Possession of open container of marijuana in vehicle" only by the article.
+    assert normalize.categorize(
+        "Possession of open container of marijuana in a vehicle", category_map, strict=True
+    )["categories"] == ["Drug offense"]
+
+    # The amended cell in full. Five offenses, nothing superseded.
+    amended = normalize.categorize(
+        "Possession of open container of marijuana in a vehicle; Defiant Trespassing; "
+        "Obstruction; Hindering Apprehension; Possession of a False ID",
+        category_map,
+        strict=True,
+    )
+    assert set(amended["categories"]) == {
+        "Drug offense",
+        "Trespassing",
+        "Obstruction",
+        "Providing false identification",
+    }
+    assert amended["reclassified_from"] == []
+    assert amended["was_reclassified"] is False, (
+        "no audit marker in the cell, so the prepended offense is an addition, "
+        "not a reclassification"
+    )
+
+    # Every category the row carried before the amendment is still present afterwards.
+    before = normalize.categorize(
+        "Defiant Trespassing; Obstruction; Hindering Apprehension; "
+        "Possession of a False ID",
+        category_map,
+        strict=True,
+    )
+    assert set(before["categories"]) <= set(amended["categories"])
+
+    # All eight spellings of the open-container drug offense land on one category.
+    # Cannabis stays a Drug offense and never an Alcohol violation: UCR counts liquor
+    # and drug violations separately, so crossing them inflates one series and
+    # undercounts the other.
+    for token in (
+        "Possession of open container of CDS (Illegal Drug) in a vehicle",
+        "Possession of open container of CDS (Prohibited Drug) in a vehicle",
+        "Possession of open container CDS (prohibited drug) in vehicle",
+        "Possession of open container of marijuana in vehicle",
+        "Possession of open container of marijuana in a vehicle",
+    ):
+        assert normalize.categorize(token, category_map, strict=True)["categories"] == [
+            "Drug offense"
+        ], token

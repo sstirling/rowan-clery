@@ -576,3 +576,18 @@ Providing false ID,offense,Providing false identification,Abbreviated form of "P
 # "Possessing false ID" above already settles -- the category covers the document, not
 # the act of handing it over -- so this is that same wording with an article added.
 Possession of a False ID,offense,Providing false identification,Article-form variant of "Possessing false ID" above
+#
+# Added 2026-12-05. One Nature token, from the same November row the 2026-12-03 fix
+# touched (RUPD 26-039115). Rowan amended that row additively two days later: it
+# PREPENDED this offense, rewrote the narrative to add a second arrestee and changed
+# "Subject arrested" to "Subjects arrested". No "Nature updated" marker, so nothing is
+# superseded and every earlier category still stands.
+#
+# "Possession of open container of marijuana in vehicle" above is the same token without
+# the article -- the eighth spelling of the open-container drug offense. Drug offense,
+# following all seven siblings: the UCR definitions Clery rests on count liquor and drug
+# violations separately, so filing cannabis as Alcohol violation would inflate one
+# series and undercount the other. Folding "a" away in fold_token was measured and
+# rejected (it collapses 3 of ~294 rows and merges two that disagree), so the article
+# form needs its own row.
+Possession of open container of marijuana in a vehicle,offense,Drug offense,Article-form variant of "Possession of open container of marijuana in vehicle" above

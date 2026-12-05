@@ -378,9 +378,9 @@ The archive's integrity rests on never mistaking a fetch failure for a deletion.
 Regenerated from the archive every run; delete `data/processed/` and it rebuilds
 identically.
 
-- **Offenses** are mapped token-by-token via `config/category_map.csv` — 294 distinct
+- **Offenses** are mapped token-by-token via `config/category_map.csv` — 295 distinct
   tokens across both publication eras, resolving to 44 canonical categories as of
-  2026-12-03. Expect both figures to climb: Rowan types these cells by hand, so new
+  2026-12-05. Expect both figures to climb: Rowan types these cells by hand, so new
   wordings arrive about monthly. An unmapped token **fails the build** rather than
   falling into a silent "Other" bucket. Dispositions work the same way through
   `config/disposition_map.csv` (131 tokens → 31 outcome flags).
