@@ -10,7 +10,7 @@
         "reason": "14LFgZwIAeQLjWSJBDkk2QNf1UI9vA0dsCB3ITSVtV2o: only 2 lines, below floor of 3"
       },
       "last_tab_census": "2026-12-05",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-06",
       "month": "November 2026",
       "month_change_count": 0,
       "name": "November 2026 Daily Crime Log",
@@ -105,7 +105,7 @@
       "absent_count": 0,
       "first_seen": "2026-10-01",
       "last_tab_census": "2026-12-03",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-06",
       "month": "September 2026",
       "name": "September 2026 Daily Crime Log",
       "snapshots": [
@@ -174,7 +174,7 @@
       "absent_count": 0,
       "first_seen": "2026-10-01",
       "last_tab_census": "2026-12-05",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-06",
       "month": "December 2026",
       "month_change_count": 0,
       "name": "December 2026 Daily Crime Log",
@@ -211,11 +211,11 @@
       ]
     },
     "1TLdzJn6iUkTi7KIUYR7A1uH-_c6NLy8yqCn3Wc16mAE": {
-      "absent_count": 56,
+      "absent_count": 57,
       "first_seen": "2026-10-01",
-      "last_absent_date": "2026-12-05",
+      "last_absent_date": "2026-12-06",
       "last_fetch_error": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "reason": "https://docs.google.com/spreadsheets/d/1TLdzJn6iUkTi7KIUYR7A1uH-_c6NLy8yqCn3Wc16mAE/export?format=csv failed after 4 attempts: HTTP Error 401: Unauthorized"
       },
       "last_tab_census": "2026-10-01",
@@ -244,7 +244,7 @@
         "reason": "1vVeupKAr-Wj6BYogmaOTPjmWvF1zR_I5u9lJsD73p3I: body is only 191 bytes"
       },
       "last_tab_census": "2026-12-05",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-06",
       "month": "October 2026",
       "name": "October 2026 Daily Crime Log",
       "snapshots": [
