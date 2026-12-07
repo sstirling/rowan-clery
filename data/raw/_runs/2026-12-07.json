@@ -1,0 +1,70 @@
+{
+  "alarms": [
+    "1TLdzJn6iUkTi7KIUYR7A1uH-_c6NLy8yqCn3Wc16mAE (June 2026 Daily Crime Log): absent for 58 runs — treating the source file as removed. Its rows are preserved in full."
+  ],
+  "archive_rows": 2674,
+  "date": "2026-12-07",
+  "files": {
+    "14LFgZwIAeQLjWSJBDkk2QNf1UI9vA0dsCB3ITSVtV2o": {
+      "month": "November 2026",
+      "name": "November 2026 Daily Crime Log",
+      "rows": 90,
+      "sha256": "330e9be2af16c6b557354c3a83359f3f750c6977b9021075d12fff9eb8df261f",
+      "snapshot_written": false,
+      "status": "ok"
+    },
+    "1HULCgv9mk7XMkfC2DKkBaOUm5rA00aVfO83lU9489p0": {
+      "month": "September 2026",
+      "name": "September 2026 Daily Crime Log",
+      "rows": 110,
+      "sha256": "26f93f474fab4d03695f8b8e80e142e87e31a0fcbcdda3e8b6559a7b6b6b39fd",
+      "snapshot_written": false,
+      "status": "ok"
+    },
+    "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts": {
+      "month": "December 2026",
+      "name": "December 2026 Daily Crime Log",
+      "rows": 18,
+      "sha256": "88255f75294619f61523a6fc25aeadee9ec746ed4efdf29f3d777aa96025c975",
+      "snapshot_written": false,
+      "status": "ok"
+    },
+    "1TLdzJn6iUkTi7KIUYR7A1uH-_c6NLy8yqCn3Wc16mAE": {
+      "error": "https://docs.google.com/spreadsheets/d/1TLdzJn6iUkTi7KIUYR7A1uH-_c6NLy8yqCn3Wc16mAE/export?format=csv failed after 4 attempts: HTTP Error 401: Unauthorized",
+      "name": "June 2026 Daily Crime Log",
+      "status": "removed"
+    },
+    "1vVeupKAr-Wj6BYogmaOTPjmWvF1zR_I5u9lJsD73p3I": {
+      "month": "October 2026",
+      "name": "October 2026 Daily Crime Log",
+      "rows": 191,
+      "sha256": "6a6566cd142c15d0034efff445a64f7908e5cbf78dd76a9014edd7228021b604",
+      "snapshot_written": false,
+      "status": "ok"
+    }
+  },
+  "folder_id": "1nYFW4qkOa-r9tCHyB5-lI1qin7giAD4p",
+  "listing": {
+    "count": 4,
+    "status": "ok"
+  },
+  "merge": {
+    "added": 0,
+    "amended": 0,
+    "changed": false,
+    "missing": 0,
+    "quarantined": [],
+    "reappeared": 0,
+    "relocated": 0,
+    "source_removed": 0,
+    "superseded": 0,
+    "unchanged": 409,
+    "unfetched": [],
+    "warnings": [],
+    "withdrawn": 0
+  },
+  "summary": "+0 added, 0 amended, 0 missing, 0 withdrawn, 0 source-removed, 0 reappeared, 0 superseded",
+  "warnings": [
+    "1 pinned file(s) absent from the listing: ['1TLdzJn6iUkTi7KIUYR7A1uH-_c6NLy8yqCn3Wc16mAE']"
+  ]
+}
