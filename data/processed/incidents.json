@@ -16,7 +16,7 @@
   },
   {
    "year": "2026-27",
-   "incidents": 456,
+   "incidents": 464,
    "months_covered": 5,
    "months": [
     "2026-08",
@@ -47,7 +47,7 @@
   },
   {
    "year": "2026-27",
-   "incidents": 439,
+   "incidents": 446,
    "months_covered": 5,
    "months": [
     "2026-08",
@@ -66,9 +66,9 @@
   "default": "occurred",
   "window_start": "2026-06",
   "window_start_label": "June 2026",
-  "total": 493,
-  "shown": 473,
-  "excluded_no_date": 11,
+  "total": 501,
+  "shown": 480,
+  "excluded_no_date": 12,
   "excluded_before_window": 9,
   "lag_median_days": {
    "CSA": 0.2,
@@ -76,21 +76,21 @@
    "RUPD": 0.0
   }
  },
- "generated_utc": "2026-12-07T02:36:23+00:00",
+ "generated_utc": "2026-12-07T22:55:17+00:00",
  "archive_started": "2026-10-01",
  "source_folder": "https://drive.google.com/drive/folders/1nYFW4qkOa-r9tCHyB5-lI1qin7giAD4p",
  "published_era": {
   "id": "drive-2026",
   "label": "Google Sheets on Drive",
-  "count": 507,
+  "count": 515,
   "since": "June 2026"
  },
  "counts": {
-  "total_archived": 507,
-  "currently_published": 409,
+  "total_archived": 515,
+  "currently_published": 417,
   "no_longer_published": 84,
   "superseded": 14,
-  "distinct_incidents": 493,
+  "distinct_incidents": 501,
   "withdrawn": 5,
   "source_removed": 79
  },
@@ -109,8 +109,8 @@
   "window_days": 7,
   "since": "2026-11-30",
   "until": "2026-12-07",
-  "added": 30,
-  "amended": 7,
+  "added": 38,
+  "amended": 8,
   "withdrawn": 1,
   "aged_out": 42,
   "runs_in_window": 6,
@@ -869,6 +869,111 @@
    "flags": []
   },
   {
+   "uid": "0723456f43c1f7a4",
+   "case_number": "RUPD 26-040106",
+   "agencies": [
+    "RUPD"
+   ],
+   "reported": {
+    "value": "2026-12-04T07:46:00",
+    "precision": "minute",
+    "raw": "12/4/26 7:46",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-10-31T02:00:00",
+    "precision": "minute",
+    "raw": "10/31/26 2:00",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 821.77,
+   "nature_raw": "Harassment; Simple Assault",
+   "categories": [
+    "Harassment",
+    "Simple assault"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "Two students reported to RUPD that they were harassed and physically assaulted by the other.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Holly Pointe Commons, Campus",
+   "disposition_raw": "Closed; Reporting parties declined police involvement",
+   "disposition_flags": [
+    "closed",
+    "rp_declined"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "October 2026",
+   "occurred_month_key": "2026-10",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-07",
+   "last_verified": "2026-12-07",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "07bc4dd09c5a5eb5",
+   "case_number": "RUPD 26-040092",
+   "agencies": [
+    "RUPD"
+   ],
+   "reported": {
+    "value": "2026-12-04T02:32:00",
+    "precision": "minute",
+    "raw": "12/4/26 2:32",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-11-18",
+    "precision": "day",
+    "raw": "11/18/26 Unk.",
+    "ongoing": false
+   },
+   "reporting_lag_hours": null,
+   "nature_raw": "Harassment",
+   "categories": [
+    "Harassment"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "Student reported to RUPD that another student has been sending them unwanted texts.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Willow Hall",
+   "disposition_raw": "Open/Active",
+   "disposition_flags": [
+    "open_active"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "November 2026",
+   "occurred_month_key": "2026-11",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-07",
+   "last_verified": "2026-12-07",
+   "missing_since": "",
+   "flags": []
+  },
+  {
    "uid": "081bb25d4f0014c6",
    "case_number": "RUPD 26-037197/ CSA 89297",
    "agencies": [
@@ -975,6 +1080,60 @@
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-10-01",
    "missing_since": "2026-10-03",
+   "flags": []
+  },
+  {
+   "uid": "095ac80de40e7c25",
+   "case_number": "RUPD 26-040214",
+   "agencies": [
+    "RUPD"
+   ],
+   "reported": {
+    "value": "2026-12-05T03:14:00",
+    "precision": "minute",
+    "raw": "12/5/26 3:14",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-12-05T03:14:00",
+    "precision": "minute",
+    "raw": "12/5/26 3:14",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 0.0,
+   "nature_raw": "Disorderly conduct",
+   "categories": [
+    "Disorderly conduct"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "A non-student was arrested by RUPD for disorderly conduct.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "223 W. High St. Apts.",
+   "disposition_raw": "Closed; Subject arrested; Trespass notice issued",
+   "disposition_flags": [
+    "closed",
+    "arrested",
+    "trespass_notice"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "December 2026",
+   "occurred_month_key": "2026-12",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-07",
+   "last_verified": "2026-12-07",
+   "missing_since": "",
    "flags": []
   },
   {
@@ -3965,6 +4124,59 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-07",
+   "last_verified": "2026-12-07",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "28d524cedc731248",
+   "case_number": "RUPD 26-040404",
+   "agencies": [
+    "RUPD"
+   ],
+   "reported": {
+    "value": "2026-12-06T16:29:00",
+    "precision": "minute",
+    "raw": "12/6/26 16:29",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-12-06T16:29:00",
+    "precision": "minute",
+    "raw": "12/6/26 16:29",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 0.0,
+   "nature_raw": "Trespassing",
+   "categories": [
+    "Trespassing"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "Two non-students were issued trespassing notices by RUPD.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Holly Pointe Commons",
+   "disposition_raw": "Closed;Trespass notices issued",
+   "disposition_flags": [
+    "closed",
+    "trespass_notice"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "December 2026",
+   "occurred_month_key": "2026-12",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-07",
    "last_verified": "2026-12-07",
    "missing_since": "",
    "flags": []
@@ -11037,6 +11249,59 @@
    "flags": []
   },
   {
+   "uid": "6482b525662b250b",
+   "case_number": "GEN 90654",
+   "agencies": [
+    "GEN"
+   ],
+   "reported": {
+    "value": "2026-12-06T15:57:00",
+    "precision": "minute",
+    "raw": "12/6/26 15:57",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": null,
+    "precision": "unknown",
+    "raw": "Fall 2026",
+    "ongoing": false
+   },
+   "reporting_lag_hours": null,
+   "nature_raw": "Domestic Violence; Stalking",
+   "categories": [
+    "Domestic violence",
+    "Stalking"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "A student report to a campus official that they were being stalked by a student ex-partner.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "James Hall, Campus",
+   "disposition_raw": "Incident not reported to RUPD; Addressed by University Department",
+   "disposition_flags": [
+    "not_reported_to_rupd",
+    "referred_university"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": null,
+   "occurred_month_key": null,
+   "occurred_school_year": null,
+   "occurred_excluded": "no_date",
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-07",
+   "last_verified": "2026-12-07",
+   "missing_since": "",
+   "flags": []
+  },
+  {
    "uid": "648f0cc344ab3030",
    "case_number": "GPD 26-030700",
    "agencies": [
@@ -17610,6 +17875,61 @@
    "flags": []
   },
   {
+   "uid": "a3e85c66d68446d9",
+   "case_number": "RUPD 26-040295",
+   "agencies": [
+    "RUPD"
+   ],
+   "reported": {
+    "value": "2026-12-05T20:20:00",
+    "precision": "minute",
+    "raw": "12/5/26 20:20",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-12-05T20:20:00",
+    "precision": "minute",
+    "raw": "12/5/26 20:20",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 0.0,
+   "nature_raw": "Obstruction; Disorderly conduct",
+   "categories": [
+    "Obstruction",
+    "Disorderly conduct"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "A non-student juvenile was arrested by RUPD for operating an e-bike in an unsafe manner and being uncooperative.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Outside of Chestnut Hall",
+   "disposition_raw": "Closed; Subject arrested; Trespass notice issued",
+   "disposition_flags": [
+    "closed",
+    "arrested",
+    "trespass_notice"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "December 2026",
+   "occurred_month_key": "2026-12",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-07",
+   "last_verified": "2026-12-07",
+   "missing_since": "",
+   "flags": []
+  },
+  {
    "uid": "a6cf5e979daff0db",
    "case_number": "GEN 86674",
    "agencies": [
@@ -19985,11 +20305,12 @@
    "campus_raw": "Glassboro",
    "era": "drive-2026",
    "location": "Recreation Center",
-   "disposition_raw": "Open/Active",
+   "disposition_raw": "Open/Active; Disposition updated; Closed; Property recovered",
    "disposition_flags": [
-    "open_active"
+    "closed",
+    "property_recovered"
    ],
-   "disposition_amended": false,
+   "disposition_amended": true,
    "month": "October 2026",
    "month_key": "2026-10",
    "school_year": "2026-27",
@@ -19998,7 +20319,7 @@
    "occurred_school_year": "2026-27",
    "occurred_excluded": null,
    "status": "active",
-   "revision": 1,
+   "revision": 2,
    "first_seen_by_archive": "2026-10-21",
    "last_verified": "2026-12-07",
    "missing_since": "",
@@ -20960,6 +21281,62 @@
    "first_seen_by_archive": "2026-10-01",
    "last_verified": "2026-11-02",
    "missing_since": "2026-11-07",
+   "flags": []
+  },
+  {
+   "uid": "c3c9fa800696da53",
+   "case_number": "RUPD 26-040429/ CSA 90675",
+   "agencies": [
+    "RUPD",
+    "CSA"
+   ],
+   "reported": {
+    "value": "2026-12-06T20:06:00",
+    "precision": "minute",
+    "raw": "12/6/26 20:06",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-12-06T20:06:00",
+    "precision": "minute",
+    "raw": "12/6/26 20:06",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 0.0,
+   "nature_raw": "Domestic Violence; Stalking",
+   "categories": [
+    "Domestic violence",
+    "Stalking"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "A non-student and an employee reported to RUPD that they were being stalked by another non-student.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Outside of Recreation Center",
+   "disposition_raw": "Closed; Reporting parties declined police involvement; Trespass notice issued",
+   "disposition_flags": [
+    "closed",
+    "rp_declined",
+    "trespass_notice"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "December 2026",
+   "occurred_month_key": "2026-12",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-07",
+   "last_verified": "2026-12-07",
+   "missing_since": "",
    "flags": []
   },
   {
@@ -23194,6 +23571,59 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-13",
+   "last_verified": "2026-12-07",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "d88dc4dec5138aa5",
+   "case_number": "RUPD 26-040341",
+   "agencies": [
+    "RUPD"
+   ],
+   "reported": {
+    "value": "2026-12-06T01:58:00",
+    "precision": "minute",
+    "raw": "12/6/26 1:58",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-12-06T01:58:00",
+    "precision": "minute",
+    "raw": "12/6/26 1:58",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 0.0,
+   "nature_raw": "DWI",
+   "categories": [
+    "DWI"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "A student was arrested by RUPD for DWI",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Holly Pointe Commons lot, Carpenter St.",
+   "disposition_raw": "Closed; Subject arrested",
+   "disposition_flags": [
+    "closed",
+    "arrested"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "December 2026",
+   "occurred_month_key": "2026-12",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-07",
    "last_verified": "2026-12-07",
    "missing_since": "",
    "flags": []
@@ -33594,6 +34024,80 @@
    "incident_uid": "650c673cc1b61cce",
    "nature": "Domestic Violence; Simple Assault",
    "observed_date": "2026-12-05"
+  },
+  {
+   "case_number": "RUPD 26-034664",
+   "change_type": "amended",
+   "cosmetic": false,
+   "field": "disposition_raw",
+   "incident_uid": "b9306c5b26edf98e",
+   "new": "Open/Active; Disposition updated; Closed; Property recovered",
+   "observed_date": "2026-12-07",
+   "old": "Open/Active"
+  },
+  {
+   "case_number": "RUPD 26-040092",
+   "change_type": "added",
+   "date_reported": "12/4/26 2:32",
+   "incident_uid": "07bc4dd09c5a5eb5",
+   "nature": "Harassment",
+   "observed_date": "2026-12-07"
+  },
+  {
+   "case_number": "RUPD 26-040106",
+   "change_type": "added",
+   "date_reported": "12/4/26 7:46",
+   "incident_uid": "0723456f43c1f7a4",
+   "nature": "Harassment; Simple Assault",
+   "observed_date": "2026-12-07"
+  },
+  {
+   "case_number": "RUPD 26-040214",
+   "change_type": "added",
+   "date_reported": "12/5/26 3:14",
+   "incident_uid": "095ac80de40e7c25",
+   "nature": "Disorderly conduct",
+   "observed_date": "2026-12-07"
+  },
+  {
+   "case_number": "RUPD 26-040295",
+   "change_type": "added",
+   "date_reported": "12/5/26 20:20",
+   "incident_uid": "a3e85c66d68446d9",
+   "nature": "Obstruction; Disorderly conduct",
+   "observed_date": "2026-12-07"
+  },
+  {
+   "case_number": "RUPD 26-040341",
+   "change_type": "added",
+   "date_reported": "12/6/26 1:58",
+   "incident_uid": "d88dc4dec5138aa5",
+   "nature": "DWI",
+   "observed_date": "2026-12-07"
+  },
+  {
+   "case_number": "GEN 90654",
+   "change_type": "added",
+   "date_reported": "12/6/26 15:57",
+   "incident_uid": "6482b525662b250b",
+   "nature": "Domestic Violence; Stalking",
+   "observed_date": "2026-12-07"
+  },
+  {
+   "case_number": "RUPD 26-040404",
+   "change_type": "added",
+   "date_reported": "12/6/26 16:29",
+   "incident_uid": "28d524cedc731248",
+   "nature": "Trespassing",
+   "observed_date": "2026-12-07"
+  },
+  {
+   "case_number": "RUPD 26-040429/ CSA 90675",
+   "change_type": "added",
+   "date_reported": "12/6/26 20:06",
+   "incident_uid": "c3c9fa800696da53",
+   "nature": "Domestic Violence; Stalking",
+   "observed_date": "2026-12-07"
   }
  ],
  "quality": {
@@ -33610,6 +34114,12 @@
    }
   ],
   "imprecise_occurred": [
+   {
+    "uid": "07bc4dd09c5a5eb5",
+    "case_number": "RUPD 26-040092",
+    "raw": "11/18/26 Unk.",
+    "precision": "day"
+   },
    {
     "uid": "0b1eaf65910f79c8",
     "case_number": "CSA 87745",
@@ -33705,6 +34215,12 @@
     "case_number": "CSA 87818",
     "raw": "10/8/26 Unk.",
     "precision": "day"
+   },
+   {
+    "uid": "6482b525662b250b",
+    "case_number": "GEN 90654",
+    "raw": "Fall 2026",
+    "precision": "unknown"
    },
    {
     "uid": "73247022eb4e824c",
@@ -33973,39 +34489,39 @@
    },
    {
     "value": "Trespassing",
-    "count": 35
+    "count": 36
+   },
+   {
+    "value": "Harassment",
+    "count": 36
    },
    {
     "value": "Motor vehicle theft",
     "count": 35
    },
    {
-    "value": "Harassment",
-    "count": 34
+    "value": "DWI",
+    "count": 33
    },
    {
-    "value": "DWI",
+    "value": "Domestic violence",
     "count": 32
+   },
+   {
+    "value": "Disorderly conduct",
+    "count": 31
+   },
+   {
+    "value": "Simple assault",
+    "count": 31
    },
    {
     "value": "Criminal mischief",
     "count": 31
    },
    {
-    "value": "Domestic violence",
-    "count": 30
-   },
-   {
-    "value": "Simple assault",
-    "count": 30
-   },
-   {
-    "value": "Disorderly conduct",
-    "count": 29
-   },
-   {
     "value": "Obstruction",
-    "count": 26
+    "count": 27
    },
    {
     "value": "Littering",
@@ -34025,7 +34541,7 @@
    },
    {
     "value": "Stalking",
-    "count": 12
+    "count": 14
    },
    {
     "value": "Resisting arrest",
@@ -34111,7 +34627,7 @@
   "school_years": [
    {
     "value": "2026-27",
-    "count": 456
+    "count": 464
    },
    {
     "value": "2025-26",
@@ -34121,7 +34637,7 @@
   "campuses": [
    {
     "value": "Glassboro",
-    "count": 484
+    "count": 492
    },
    {
     "value": "Rowan-Virtua SOM (Stratford)",
@@ -34150,12 +34666,12 @@
     "count": 42
    },
    {
-    "value": "July 2026",
-    "count": 23
+    "value": "December 2026",
+    "count": 26
    },
    {
-    "value": "December 2026",
-    "count": 18
+    "value": "July 2026",
+    "count": 23
    },
    {
     "value": "June 2026",
@@ -34165,7 +34681,7 @@
   "locations": [
    {
     "value": "Holly Pointe Commons",
-    "count": 23
+    "count": 24
    },
    {
     "value": "N. Main St./ Carpenter St.",
@@ -34244,6 +34760,10 @@
     "count": 4
    },
    {
+    "value": "Outside of Chestnut Hall",
+    "count": 4
+   },
+   {
     "value": "Lot O",
     "count": 4
    },
@@ -34272,7 +34792,11 @@
     "count": 4
    },
    {
-    "value": "Outside of Chestnut Hall",
+    "value": "Willow Hall",
+    "count": 3
+   },
+   {
+    "value": "223 W. High St. Apts.",
     "count": 3
    },
    {
@@ -34328,10 +34852,6 @@
     "count": 2
    },
    {
-    "value": "223 W. High St. Apts.",
-    "count": 2
-   },
-   {
     "value": "Whitney Center",
     "count": 2
    },
@@ -34345,10 +34865,6 @@
    },
    {
     "value": "Rowan Blvd./Mullica Hill Rd.",
-    "count": 2
-   },
-   {
-    "value": "Willow Hall",
     "count": 2
    },
    {
@@ -34461,6 +34977,10 @@
    },
    {
     "value": "N. Poplar St./ W. High St.",
+    "count": 1
+   },
+   {
+    "value": "Holly Pointe Commons, Campus",
     "count": 1
    },
    {
@@ -34677,6 +35197,10 @@
    },
    {
     "value": "Campus (near North Halls gazebo)",
+    "count": 1
+   },
+   {
+    "value": "James Hall, Campus",
     "count": 1
    },
    {
@@ -34920,6 +35444,10 @@
     "count": 1
    },
    {
+    "value": "Outside of Recreation Center",
+    "count": 1
+   },
+   {
     "value": "Outside of Chamberlain Student Center",
     "count": 1
    },
@@ -34961,6 +35489,10 @@
    },
    {
     "value": "Delsea Dr./ West St.",
+    "count": 1
+   },
+   {
+    "value": "Holly Pointe Commons lot, Carpenter St.",
     "count": 1
    },
    {
@@ -35066,12 +35598,12 @@
   ],
   "disposition_flags": [
    {
-    "value": "summons_issued",
-    "count": 212
+    "value": "closed",
+    "count": 218
    },
    {
-    "value": "closed",
-    "count": 211
+    "value": "summons_issued",
+    "count": 212
    },
    {
     "value": "glassboro_pd",
@@ -35079,7 +35611,7 @@
    },
    {
     "value": "arrested",
-    "count": 94
+    "count": 97
    },
    {
     "value": "open_active",
@@ -35087,27 +35619,27 @@
    },
    {
     "value": "referred_university",
-    "count": 45
+    "count": 46
    },
    {
     "value": "trespass_notice",
-    "count": 39
+    "count": 43
+   },
+   {
+    "value": "rp_declined",
+    "count": 30
    },
    {
     "value": "inactive",
     "count": 30
    },
    {
-    "value": "rp_declined",
+    "value": "not_reported_to_rupd",
     "count": 28
    },
    {
-    "value": "not_reported_to_rupd",
-    "count": 27
-   },
-   {
     "value": "property_recovered",
-    "count": 16
+    "count": 17
    },
    {
     "value": "rp_referred_to_complaint",
@@ -35181,7 +35713,7 @@
   "agencies": [
    {
     "value": "RUPD",
-    "count": 291
+    "count": 298
    },
    {
     "value": "GPD",
@@ -35189,17 +35721,17 @@
    },
    {
     "value": "CSA",
-    "count": 80
+    "count": 81
    },
    {
     "value": "GEN",
-    "count": 14
+    "count": 15
    }
   ],
   "statuses": [
    {
     "value": "active",
-    "count": 409
+    "count": 417
    },
    {
     "value": "source_removed",
@@ -35503,7 +36035,7 @@
   },
   {
    "date": "2026-12-07",
-   "summary": "+0 added, 0 amended, 0 missing, 0 withdrawn, 0 source-removed, 0 reappeared, 0 superseded",
+   "summary": "+8 added, 1 amended, 0 missing, 0 withdrawn, 0 source-removed, 0 reappeared, 0 superseded",
    "alarms": 1
   }
  ]

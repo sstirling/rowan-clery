@@ -3031,3 +3031,12 @@
 {"case_number": "CSA 88476", "change_type": "withdrawn", "confirmations": 3, "date_reported": "", "incident_uid": "e9f04dea778e0fef", "last_known_disposition": "Incident not reported to RUPD; Addressed by University Department", "missing_since": "2026-12-03", "nature": "Criminal mischief", "observed_date": "2026-12-05"}
 {"case_number": "RUPD 26-037546", "change_type": "added", "date_reported": "11/12/26 19:18", "incident_uid": "ca2c1c1aa728fee9", "nature": "Theft", "observed_date": "2026-12-05"}
 {"case_number": "RUPD 26-039991/ CSA 90560", "change_type": "added", "date_reported": "12/3/26 10:39", "incident_uid": "650c673cc1b61cce", "nature": "Domestic Violence; Simple Assault", "observed_date": "2026-12-05"}
+{"case_number": "RUPD 26-034664", "change_type": "amended", "cosmetic": false, "field": "disposition_raw", "incident_uid": "b9306c5b26edf98e", "new": "Open/Active; Disposition updated; Closed; Property recovered", "observed_date": "2026-12-07", "old": "Open/Active"}
+{"case_number": "RUPD 26-040092", "change_type": "added", "date_reported": "12/4/26 2:32", "incident_uid": "07bc4dd09c5a5eb5", "nature": "Harassment", "observed_date": "2026-12-07"}
+{"case_number": "RUPD 26-040106", "change_type": "added", "date_reported": "12/4/26 7:46", "incident_uid": "0723456f43c1f7a4", "nature": "Harassment; Simple Assault", "observed_date": "2026-12-07"}
+{"case_number": "RUPD 26-040214", "change_type": "added", "date_reported": "12/5/26 3:14", "incident_uid": "095ac80de40e7c25", "nature": "Disorderly conduct", "observed_date": "2026-12-07"}
+{"case_number": "RUPD 26-040295", "change_type": "added", "date_reported": "12/5/26 20:20", "incident_uid": "a3e85c66d68446d9", "nature": "Obstruction; Disorderly conduct", "observed_date": "2026-12-07"}
+{"case_number": "RUPD 26-040341", "change_type": "added", "date_reported": "12/6/26 1:58", "incident_uid": "d88dc4dec5138aa5", "nature": "DWI", "observed_date": "2026-12-07"}
+{"case_number": "GEN 90654", "change_type": "added", "date_reported": "12/6/26 15:57", "incident_uid": "6482b525662b250b", "nature": "Domestic Violence; Stalking", "observed_date": "2026-12-07"}
+{"case_number": "RUPD 26-040404", "change_type": "added", "date_reported": "12/6/26 16:29", "incident_uid": "28d524cedc731248", "nature": "Trespassing", "observed_date": "2026-12-07"}
+{"case_number": "RUPD 26-040429/ CSA 90675", "change_type": "added", "date_reported": "12/6/26 20:06", "incident_uid": "c3c9fa800696da53", "nature": "Domestic Violence; Stalking", "observed_date": "2026-12-07"}
