@@ -9,8 +9,8 @@
         "date": "2026-11-03",
         "reason": "14LFgZwIAeQLjWSJBDkk2QNf1UI9vA0dsCB3ITSVtV2o: only 2 lines, below floor of 3"
       },
-      "last_tab_census": "2026-12-05",
-      "last_verified": "2026-12-09",
+      "last_tab_census": "2026-12-10",
+      "last_verified": "2026-12-10",
       "month": "November 2026",
       "month_change_count": 0,
       "name": "November 2026 Daily Crime Log",
@@ -94,6 +94,11 @@
           "bytes": 21500,
           "date": "2026-12-05",
           "sha256": "330e9be2af16c6b557354c3a83359f3f750c6977b9021075d12fff9eb8df261f"
+        },
+        {
+          "bytes": 21506,
+          "date": "2026-12-10",
+          "sha256": "d66efeca2f8157c5ff8e523321d377479fe433846091eff6feb6c3c5ec7662b5"
         }
       ],
       "status": "present",
@@ -104,8 +109,8 @@
     "1HULCgv9mk7XMkfC2DKkBaOUm5rA00aVfO83lU9489p0": {
       "absent_count": 0,
       "first_seen": "2026-10-01",
-      "last_tab_census": "2026-12-03",
-      "last_verified": "2026-12-09",
+      "last_tab_census": "2026-12-10",
+      "last_verified": "2026-12-10",
       "month": "September 2026",
       "name": "September 2026 Daily Crime Log",
       "snapshots": [
@@ -173,8 +178,8 @@
     "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts": {
       "absent_count": 0,
       "first_seen": "2026-10-01",
-      "last_tab_census": "2026-12-07",
-      "last_verified": "2026-12-09",
+      "last_tab_census": "2026-12-10",
+      "last_verified": "2026-12-10",
       "month": "December 2026",
       "month_change_count": 0,
       "name": "December 2026 Daily Crime Log",
@@ -208,6 +213,11 @@
           "bytes": 6225,
           "date": "2026-12-07",
           "sha256": "19045566a5426fbb84930ad2b9378aa7a49d8fcdef02051d51e62c9f34f01b2d"
+        },
+        {
+          "bytes": 7807,
+          "date": "2026-12-10",
+          "sha256": "d6cdd2af704d1dd52a173bc068fed5f533815f457807ba76a72ccd29a53a65e4"
         }
       ],
       "status": "present",
@@ -216,11 +226,11 @@
       ]
     },
     "1TLdzJn6iUkTi7KIUYR7A1uH-_c6NLy8yqCn3Wc16mAE": {
-      "absent_count": 60,
+      "absent_count": 61,
       "first_seen": "2026-10-01",
-      "last_absent_date": "2026-12-09",
+      "last_absent_date": "2026-12-10",
       "last_fetch_error": {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "reason": "https://docs.google.com/spreadsheets/d/1TLdzJn6iUkTi7KIUYR7A1uH-_c6NLy8yqCn3Wc16mAE/export?format=csv failed after 4 attempts: HTTP Error 401: Unauthorized"
       },
       "last_tab_census": "2026-10-01",
@@ -249,7 +259,7 @@
         "reason": "1vVeupKAr-Wj6BYogmaOTPjmWvF1zR_I5u9lJsD73p3I: body is only 191 bytes"
       },
       "last_tab_census": "2026-12-07",
-      "last_verified": "2026-12-09",
+      "last_verified": "2026-12-10",
       "month": "October 2026",
       "name": "October 2026 Daily Crime Log",
       "snapshots": [
