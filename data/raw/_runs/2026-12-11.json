@@ -10,7 +10,7 @@
       "name": "November 2026 Daily Crime Log",
       "rows": 91,
       "sha256": "231bb4fb25669f67ae2cfb27f4a4af401572d54bbdb812ba58167acb5dcf300f",
-      "snapshot_written": true,
+      "snapshot_written": false,
       "status": "ok"
     },
     "1HULCgv9mk7XMkfC2DKkBaOUm5rA00aVfO83lU9489p0": {
@@ -49,23 +49,23 @@
     "status": "ok"
   },
   "merge": {
-    "added": 1,
+    "added": 0,
     "amended": 0,
-    "changed": true,
-    "missing": 1,
+    "changed": false,
+    "missing": 0,
     "quarantined": [],
     "reappeared": 0,
     "relocated": 0,
     "source_removed": 0,
     "superseded": 0,
-    "unchanged": 424,
+    "unchanged": 425,
     "unfetched": [],
     "warnings": [
       "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts: 1 row(s) absent — advancing confirmation ladder"
     ],
     "withdrawn": 0
   },
-  "summary": "+1 added, 0 amended, 1 missing, 0 withdrawn, 0 source-removed, 0 reappeared, 0 superseded",
+  "summary": "+0 added, 0 amended, 0 missing, 0 withdrawn, 0 source-removed, 0 reappeared, 0 superseded",
   "warnings": [
     "1 pinned file(s) absent from the listing: ['1TLdzJn6iUkTi7KIUYR7A1uH-_c6NLy8yqCn3Wc16mAE']",
     "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts: 1 row(s) absent — advancing confirmation ladder"
