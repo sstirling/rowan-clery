@@ -76,7 +76,7 @@
    "RUPD": 0.0
   }
  },
- "generated_utc": "2026-12-12T02:32:08+00:00",
+ "generated_utc": "2026-12-12T11:10:33+00:00",
  "archive_started": "2026-10-01",
  "source_folder": "https://drive.google.com/drive/folders/1nYFW4qkOa-r9tCHyB5-lI1qin7giAD4p",
  "published_era": {
@@ -102,8 +102,7 @@
    "1TLdzJn6iUkTi7KIUYR7A1uH-_c6NLy8yqCn3Wc16mAE (June 2026 Daily Crime Log): absent for 63 runs — treating the source file as removed. Its rows are preserved in full."
   ],
   "warnings": [
-   "1 pinned file(s) absent from the listing: ['1TLdzJn6iUkTi7KIUYR7A1uH-_c6NLy8yqCn3Wc16mAE']",
-   "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts: 1 row(s) absent — advancing confirmation ladder"
+   "1 pinned file(s) absent from the listing: ['1TLdzJn6iUkTi7KIUYR7A1uH-_c6NLy8yqCn3Wc16mAE']"
   ]
  },
  "activity": {
@@ -36694,7 +36693,7 @@
   },
   {
    "date": "2026-12-12",
-   "summary": "+0 added, 0 amended, 0 missing, 1 withdrawn, 0 source-removed, 0 reappeared, 0 superseded",
+   "summary": "+0 added, 0 amended, 0 missing, 0 withdrawn, 0 source-removed, 0 reappeared, 0 superseded",
    "alarms": 1
   }
  ]
