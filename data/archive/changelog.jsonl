@@ -3054,3 +3054,4 @@
 {"case_number": "CSA 90792", "change_type": "added", "date_reported": "12/9/26 10:07", "incident_uid": "e798b7033db6f169", "nature": "Harassment", "observed_date": "2026-12-10"}
 {"case_number": "GPD 26-038865", "change_type": "missing", "confirmations": 2, "incident_uid": "d2fbc1cf4720018e", "missing_since": "2026-12-10", "observed_date": "2026-12-11"}
 {"case_number": "RUPD 26-037844", "change_type": "added", "date_reported": "11/15/26 3:36", "incident_uid": "fe0646fb25fcf6a9", "nature": "Possession of open container of alcohol in a vehicle", "observed_date": "2026-12-11"}
+{"case_number": "GPD 26-038865", "change_type": "withdrawn", "confirmations": 3, "date_reported": "12/1/26 11:12", "incident_uid": "d2fbc1cf4720018e", "last_known_disposition": "Glassboro Police Case; Subject issued summons", "missing_since": "2026-12-10", "nature": "Littering", "observed_date": "2026-12-12"}
