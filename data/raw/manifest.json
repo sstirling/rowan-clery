@@ -233,6 +233,11 @@
           "bytes": 9165,
           "date": "2026-12-15",
           "sha256": "3d54b64c9ccb2d1c9a49bd659a33f5eae4f4440a3c3a3b43c8315982ceda0264"
+        },
+        {
+          "bytes": 9372,
+          "date": "2026-12-15.2",
+          "sha256": "96908a2272d38a580d2c9af7c3fb7848df7df7e8c0546d7f37add15748ba84c1"
         }
       ],
       "status": "present",
