@@ -16,7 +16,7 @@
   },
   {
    "year": "2026-27",
-   "incidents": 473,
+   "incidents": 481,
    "months_covered": 5,
    "months": [
     "2026-08",
@@ -47,7 +47,7 @@
   },
   {
    "year": "2026-27",
-   "incidents": 455,
+   "incidents": 463,
    "months_covered": 5,
    "months": [
     "2026-08",
@@ -66,8 +66,8 @@
   "default": "occurred",
   "window_start": "2026-06",
   "window_start_label": "June 2026",
-  "total": 510,
-  "shown": 489,
+  "total": 518,
+  "shown": 497,
   "excluded_no_date": 12,
   "excluded_before_window": 9,
   "lag_median_days": {
@@ -76,30 +76,30 @@
    "RUPD": 0.0
   }
  },
- "generated_utc": "2026-12-14T09:33:26+00:00",
+ "generated_utc": "2026-12-15T06:42:31+00:00",
  "archive_started": "2026-10-01",
  "source_folder": "https://drive.google.com/drive/folders/1nYFW4qkOa-r9tCHyB5-lI1qin7giAD4p",
  "published_era": {
   "id": "drive-2026",
   "label": "Google Sheets on Drive",
-  "count": 524,
+  "count": 532,
   "since": "June 2026"
  },
  "counts": {
-  "total_archived": 524,
-  "currently_published": 425,
+  "total_archived": 532,
+  "currently_published": 433,
   "no_longer_published": 85,
   "superseded": 14,
-  "distinct_incidents": 510,
+  "distinct_incidents": 518,
   "withdrawn": 6,
   "source_removed": 79
  },
  "status": {
-  "last_run": "2026-12-14",
-  "last_successful_run": "2026-12-14",
+  "last_run": "2026-12-15",
+  "last_successful_run": "2026-12-15",
   "staleness_days": 0,
   "alarms": [
-   "1TLdzJn6iUkTi7KIUYR7A1uH-_c6NLy8yqCn3Wc16mAE (June 2026 Daily Crime Log): absent for 65 runs — treating the source file as removed. Its rows are preserved in full."
+   "1TLdzJn6iUkTi7KIUYR7A1uH-_c6NLy8yqCn3Wc16mAE (June 2026 Daily Crime Log): absent for 66 runs — treating the source file as removed. Its rows are preserved in full."
   ],
   "warnings": [
    "1 pinned file(s) absent from the listing: ['1TLdzJn6iUkTi7KIUYR7A1uH-_c6NLy8yqCn3Wc16mAE']"
@@ -107,14 +107,14 @@
  },
  "activity": {
   "window_days": 7,
-  "since": "2026-12-07",
-  "until": "2026-12-14",
+  "since": "2026-12-08",
+  "until": "2026-12-15",
   "added": 17,
-  "amended": 3,
+  "amended": 2,
   "withdrawn": 1,
   "aged_out": 0,
   "runs_in_window": 8,
-  "checked_total": 65,
+  "checked_total": 66,
   "staleness_days": 0
  },
  "incidents": [
@@ -169,7 +169,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-04",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -223,7 +223,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-25",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -329,7 +329,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -383,7 +383,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -436,7 +436,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -489,7 +489,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -542,7 +542,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -596,7 +596,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -649,7 +649,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -757,7 +757,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -864,7 +864,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -918,7 +918,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-07",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -969,7 +969,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-07",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -1023,7 +1023,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-11",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -1132,7 +1132,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-07",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -1186,7 +1186,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-14",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -1239,7 +1239,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -1346,7 +1346,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -1400,7 +1400,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -1505,7 +1505,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -1560,7 +1560,7 @@
    "status": "active",
    "revision": 3,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -1616,7 +1616,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-02",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -1668,7 +1668,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -1722,7 +1722,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -1775,7 +1775,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -1827,7 +1827,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-02",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -1880,7 +1880,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -1989,7 +1989,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -2095,7 +2095,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -2201,7 +2201,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -2254,7 +2254,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -2306,7 +2306,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -2359,7 +2359,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -2414,7 +2414,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-15",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -2467,7 +2467,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -2520,7 +2520,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -2574,7 +2574,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -2633,6 +2633,58 @@
    ]
   },
   {
+   "uid": "17db2f8770b8dc94",
+   "case_number": "RUPD 26-037535",
+   "agencies": [
+    "RUPD"
+   ],
+   "reported": {
+    "value": "2026-11-11T15:36:00",
+    "precision": "minute",
+    "raw": "11/11/26 15:36",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-11-07T15:00:00",
+    "precision": "minute",
+    "raw": "11/7/26 15:00",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 96.6,
+   "nature_raw": "Motor Vehicle Theft (Electric bike)",
+   "categories": [
+    "Motor vehicle theft"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "Non-student reported to RUPD that their Ebike was stolen.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Outside of Whitney Center",
+   "disposition_raw": "Open/Active",
+   "disposition_flags": [
+    "open_active"
+   ],
+   "disposition_amended": false,
+   "month": "November 2026",
+   "month_key": "2026-11",
+   "school_year": "2026-27",
+   "occurred_month": "November 2026",
+   "occurred_month_key": "2026-11",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-15",
+   "last_verified": "2026-12-15",
+   "missing_since": "",
+   "flags": []
+  },
+  {
    "uid": "17e9847b84278546",
    "case_number": "RUPD 26-031675/ CSA 87187, 87189",
    "agencies": [
@@ -2687,7 +2739,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -2740,7 +2792,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -2794,7 +2846,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-11",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -2847,7 +2899,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-08",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -2903,7 +2955,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-14",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -2955,7 +3007,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-17",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -3007,7 +3059,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-02",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -3114,7 +3166,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-06",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -3167,7 +3219,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -3220,7 +3272,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -3274,7 +3326,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -3328,7 +3380,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -3381,7 +3433,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -3434,7 +3486,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -3594,7 +3646,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -3646,7 +3698,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -3698,7 +3750,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-13",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -3751,7 +3803,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -3804,7 +3856,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -3859,7 +3911,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -3912,7 +3964,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -4015,7 +4067,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -4067,7 +4119,59 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-10",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "282d3f2046068b63",
+   "case_number": "RUPD 26-040791",
+   "agencies": [
+    "RUPD"
+   ],
+   "reported": {
+    "value": "2026-12-09T12:39:00",
+    "precision": "minute",
+    "raw": "12/9/26 12:39",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-12-07T12:00:00",
+    "precision": "minute",
+    "raw": "12/7/26 12:00",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 48.65,
+   "nature_raw": "Theft",
+   "categories": [
+    "Theft"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "An employee reported to RUPD that stored merchandise was stolen.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Intermediate School",
+   "disposition_raw": "Open/Active",
+   "disposition_flags": [
+    "open_active"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "December 2026",
+   "occurred_month_key": "2026-12",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-15",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -4120,7 +4224,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -4176,7 +4280,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -4229,7 +4333,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-07",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -4282,7 +4386,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -4338,7 +4442,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-19",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -4392,7 +4496,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -4444,7 +4548,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -4498,7 +4602,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -4551,7 +4655,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -4603,7 +4707,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-15",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -4656,7 +4760,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -4763,7 +4867,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -4816,7 +4920,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-06",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -4870,7 +4974,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -4926,7 +5030,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -4979,7 +5083,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -5031,7 +5135,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -5084,7 +5188,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -5136,7 +5240,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-17",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -5243,7 +5347,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-10",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -5296,7 +5400,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -5351,7 +5455,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-15",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -5404,7 +5508,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -5459,7 +5563,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -5512,7 +5616,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -5565,7 +5669,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -5618,7 +5722,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -5672,7 +5776,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -5726,7 +5830,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -5780,7 +5884,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -5834,7 +5938,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-14",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -5887,7 +5991,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -5940,7 +6044,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -5998,7 +6102,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -6051,7 +6155,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -6157,7 +6261,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -6211,7 +6315,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-25",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -6267,7 +6371,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -6320,7 +6424,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-22",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -6372,7 +6476,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -6484,7 +6588,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -6538,7 +6642,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -6696,7 +6800,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-13",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -6748,7 +6852,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -6801,7 +6905,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -6908,7 +7012,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -6961,7 +7065,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -7014,7 +7118,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -7121,7 +7225,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -7174,7 +7278,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -7230,7 +7334,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-14",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -7282,7 +7386,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-14",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -7334,7 +7438,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-22",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -7387,7 +7491,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -7440,7 +7544,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -7495,7 +7599,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -7549,7 +7653,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -7602,7 +7706,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -7655,7 +7759,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -7708,7 +7812,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -7759,7 +7863,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-16",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -7865,7 +7969,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -7917,7 +8021,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -7970,7 +8074,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-18",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -8082,7 +8186,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-17",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -8136,7 +8240,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -8189,7 +8293,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -8241,7 +8345,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-22",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -8295,7 +8399,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -8348,7 +8452,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -8401,7 +8505,60 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "4b95fdb1e2ccf8e7",
+   "case_number": "RUPD 26-041007",
+   "agencies": [
+    "RUPD"
+   ],
+   "reported": {
+    "value": "2026-12-10T23:01:00",
+    "precision": "minute",
+    "raw": "12/10/26 23:01",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-12-10T23:01:00",
+    "precision": "minute",
+    "raw": "12/10/26 23:01",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 0.0,
+   "nature_raw": "Possession of open container of alcohol",
+   "categories": [
+    "Alcohol violation"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "RUPD issued a summons to a student for possession of an open alcohol container.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Outside of Discovery Hall",
+   "disposition_raw": "Closed; Subject issued summons",
+   "disposition_flags": [
+    "closed",
+    "summons_issued"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "December 2026",
+   "occurred_month_key": "2026-12",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-15",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -8454,7 +8611,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -8511,7 +8668,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -8564,7 +8721,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -8673,7 +8830,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-04",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -8728,7 +8885,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -8781,7 +8938,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -8834,7 +8991,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -8887,7 +9044,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -8940,7 +9097,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -8993,7 +9150,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -9048,7 +9205,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -9101,7 +9258,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -9154,7 +9311,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -9212,7 +9369,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -9320,7 +9477,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -9372,7 +9529,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-05",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -9425,7 +9582,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-13",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -9478,7 +9635,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -9531,7 +9688,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -9584,7 +9741,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -9637,7 +9794,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -9742,7 +9899,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-25",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -9796,7 +9953,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -9902,7 +10059,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -9956,7 +10113,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-16",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -10014,7 +10171,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -10068,7 +10225,59 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "5c08a82e9ea8a6a7",
+   "case_number": "RUPD 26-040953",
+   "agencies": [
+    "RUPD"
+   ],
+   "reported": {
+    "value": "2026-12-10T15:11:00",
+    "precision": "minute",
+    "raw": "12/10/26 15:11",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-12-10T14:17:00",
+    "precision": "minute",
+    "raw": "12/10/26 14:17",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 0.9,
+   "nature_raw": "Motor Vehicle Theft (Electric Scooter)",
+   "categories": [
+    "Motor vehicle theft"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "Student reported to RUPD that their E-scooter was stolen.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Outside of Edgewood Park Apts.",
+   "disposition_raw": "Open/Active",
+   "disposition_flags": [
+    "open_active"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "December 2026",
+   "occurred_month_key": "2026-12",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-15",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -10121,7 +10330,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -10174,7 +10383,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -10227,7 +10436,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-19",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -10280,7 +10489,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -10332,7 +10541,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-22",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -10384,7 +10593,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-17",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -10491,7 +10700,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -10544,7 +10753,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -10707,7 +10916,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -10763,7 +10972,7 @@
    "status": "active",
    "revision": 3,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -10816,7 +11025,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -10869,7 +11078,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -10922,7 +11131,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -10975,7 +11184,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -11083,7 +11292,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -11136,7 +11345,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -11189,7 +11398,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -11242,7 +11451,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -11295,7 +11504,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -11348,7 +11557,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -11401,7 +11610,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-12-07",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -11455,7 +11664,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -11511,7 +11720,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-05",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -11563,7 +11772,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-17",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -11616,7 +11825,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-21",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -11669,7 +11878,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-12",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -11721,7 +11930,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -11773,7 +11982,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-10",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -11826,7 +12035,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -11933,7 +12142,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-02",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -11987,7 +12196,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -12040,7 +12249,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -12093,7 +12302,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -12146,7 +12355,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -12199,7 +12408,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -12253,7 +12462,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -12360,7 +12569,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -12468,7 +12677,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -12521,7 +12730,60 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "6e4820b05b31a77e",
+   "case_number": "RUPD 26-040985",
+   "agencies": [
+    "RUPD"
+   ],
+   "reported": {
+    "value": "2026-12-10T20:47:00",
+    "precision": "minute",
+    "raw": "12/10/26 20:47",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-12-10T20:47:00",
+    "precision": "minute",
+    "raw": "12/10/26 20:47",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 0.0,
+   "nature_raw": "Trespassing",
+   "categories": [
+    "Trespassing"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "Non-student was found trespassing.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Chamberlain Student Center",
+   "disposition_raw": "Closed; Trespass notice issued",
+   "disposition_flags": [
+    "closed",
+    "trespass_notice"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "December 2026",
+   "occurred_month_key": "2026-12",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-15",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -12579,7 +12841,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -12633,7 +12895,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -12686,7 +12948,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-15",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -12738,7 +13000,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-02",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -12791,7 +13053,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -12843,7 +13105,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-19",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -12895,7 +13157,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -12948,7 +13210,7 @@
    "status": "active",
    "revision": 3,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -13001,7 +13263,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-17",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -13054,7 +13316,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -13107,7 +13369,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -13162,7 +13424,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-12",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -13221,7 +13483,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -13278,7 +13540,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-06",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -13330,7 +13592,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-02",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -13383,7 +13645,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-05",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -13436,7 +13698,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-25",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -13489,7 +13751,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -13596,7 +13858,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-08",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -13650,7 +13912,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -13703,7 +13965,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-08",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -13756,7 +14018,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -13808,7 +14070,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -13917,7 +14179,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -13970,7 +14232,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-25",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -14022,7 +14284,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -14128,7 +14390,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-13",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -14181,7 +14443,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -14236,7 +14498,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -14342,7 +14604,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -14395,7 +14657,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -14448,7 +14710,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -14501,7 +14763,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -14553,7 +14815,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -14714,7 +14976,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -14766,7 +15028,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -14819,7 +15081,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -14872,7 +15134,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -14924,7 +15186,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -14978,7 +15240,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -15031,7 +15293,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -15139,7 +15401,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-02",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -15191,7 +15453,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -15297,7 +15559,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -15354,7 +15616,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -15407,7 +15669,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -15461,7 +15723,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -15565,7 +15827,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-17",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -15670,7 +15932,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-19",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -15776,7 +16038,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -15887,7 +16149,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -15940,7 +16202,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-02",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -15993,7 +16255,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -16100,7 +16362,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-21",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -16154,7 +16416,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -16206,7 +16468,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-17",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -16261,7 +16523,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -16368,7 +16630,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -16421,7 +16683,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -16473,7 +16735,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-21",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -16529,7 +16791,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -16581,7 +16843,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-10",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -16634,7 +16896,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -16687,7 +16949,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -16740,7 +17002,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-04",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -16793,7 +17055,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -16845,7 +17107,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-02",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -16899,7 +17161,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-13",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -16953,7 +17215,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -17063,7 +17325,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -17223,7 +17485,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -17276,7 +17538,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-11",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -17331,7 +17593,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-19",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -17384,7 +17646,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -17437,7 +17699,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -17490,7 +17752,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-13",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -17547,7 +17809,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-15",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -17599,7 +17861,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-30",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -17655,7 +17917,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-15",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -17708,7 +17970,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -17761,7 +18023,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -17814,7 +18076,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -17972,7 +18234,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -18025,7 +18287,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -18133,7 +18395,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-07",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -18185,7 +18447,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -18291,7 +18553,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -18343,7 +18605,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-04",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -18396,7 +18658,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -18502,7 +18764,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -18555,7 +18817,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -18608,7 +18870,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -18661,7 +18923,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -18714,7 +18976,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -18767,7 +19029,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -18820,7 +19082,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -18873,7 +19135,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -18927,7 +19189,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -18980,7 +19242,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-10",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -19032,7 +19294,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-22",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -19141,7 +19403,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -19194,7 +19456,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -19247,7 +19509,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -19300,7 +19562,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-08",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -19353,7 +19615,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-08",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -19516,7 +19778,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -19570,7 +19832,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -19623,7 +19885,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-08",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -19676,7 +19938,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -19728,7 +19990,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-15",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -19784,7 +20046,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-19",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -19837,7 +20099,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -19943,7 +20205,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -19996,7 +20258,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -20050,7 +20312,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -20103,7 +20365,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -20156,7 +20418,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -20265,7 +20527,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -20370,7 +20632,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-13",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -20423,7 +20685,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -20476,7 +20738,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -20529,7 +20791,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -20582,7 +20844,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-21",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -20635,7 +20897,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-25",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -20687,7 +20949,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-11",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -20740,7 +21002,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -20793,7 +21055,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -21009,7 +21271,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -21065,7 +21327,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-10",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -21171,7 +21433,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -21223,7 +21485,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -21277,7 +21539,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -21384,7 +21646,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -21437,7 +21699,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -21489,7 +21751,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-22",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -21542,7 +21804,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -21652,7 +21914,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-07",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -21705,7 +21967,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -21812,7 +22074,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-12",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -21865,7 +22127,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -21918,7 +22180,61 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "c5fb0afdbc1e00e1",
+   "case_number": "RUPD 26-040744",
+   "agencies": [
+    "RUPD"
+   ],
+   "reported": {
+    "value": "2026-12-08T07:17:00",
+    "precision": "minute",
+    "raw": "12/8/26 7:17",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-12-07T12:00:00",
+    "precision": "minute",
+    "raw": "12/7/26 12:00",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 19.28,
+   "nature_raw": "Theft; Trespassing",
+   "categories": [
+    "Theft",
+    "Trespassing"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "Non-student reported to RUPD that their backpack and clothing were stolen.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Wilson Hall",
+   "disposition_raw": "Open/Active; Trespass notice issued",
+   "disposition_flags": [
+    "open_active",
+    "trespass_notice"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "December 2026",
+   "occurred_month_key": "2026-12",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-15",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -21970,7 +22286,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -22022,7 +22338,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -22075,7 +22391,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -22129,7 +22445,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -22237,7 +22553,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -22289,7 +22605,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-05",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -22343,7 +22659,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -22397,7 +22713,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -22451,7 +22767,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -22504,7 +22820,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-18",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -22556,7 +22872,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -22661,7 +22977,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -22714,7 +23030,60 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "cfcd2fa7422e06b9",
+   "case_number": "CSA 90903",
+   "agencies": [
+    "CSA"
+   ],
+   "reported": {
+    "value": "2026-12-10T22:35:00",
+    "precision": "minute",
+    "raw": "12/10/26 22:35",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-12-10T20:40:00",
+    "precision": "minute",
+    "raw": "12/10/26 20:40",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": 1.92,
+   "nature_raw": "Providing alcohol to underage",
+   "categories": [
+    "Alcohol violation"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "Student was providing alcohol to those underage.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "220 Rowan Blvd. Apts.",
+   "disposition_raw": "Incident not reported to RUPD; Addressed by University Department",
+   "disposition_flags": [
+    "not_reported_to_rupd",
+    "referred_university"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "December 2026",
+   "occurred_month_key": "2026-12",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-15",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -22820,7 +23189,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -22873,7 +23242,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -22981,7 +23350,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -23035,7 +23404,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -23141,7 +23510,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -23195,7 +23564,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -23304,7 +23673,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -23409,7 +23778,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -23463,7 +23832,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-04",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -23516,7 +23885,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -23570,7 +23939,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -23675,7 +24044,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -23727,7 +24096,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-13",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -23780,7 +24149,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-08",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -23834,7 +24203,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -23888,7 +24257,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-13",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -23941,7 +24310,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-07",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -23994,7 +24363,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -24104,7 +24473,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -24159,7 +24528,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -24212,7 +24581,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -24318,7 +24687,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": [
     "near_duplicate"
@@ -24373,7 +24742,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -24426,7 +24795,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-15",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -24479,7 +24848,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-08",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -24531,7 +24900,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-05",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -24583,7 +24952,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -24636,7 +25005,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-08",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -24691,7 +25060,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-17",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -24746,7 +25115,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-19",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -24799,7 +25168,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -24851,7 +25220,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-02",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -24904,7 +25273,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -24957,7 +25326,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -25009,7 +25378,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-04",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -25276,7 +25645,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -25329,7 +25698,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-10",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -25381,7 +25750,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -25434,7 +25803,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -25487,7 +25856,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -25540,7 +25909,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -25863,7 +26232,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-20",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -25915,7 +26284,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-07",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -25968,7 +26337,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -26076,7 +26445,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -26129,7 +26498,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -26182,7 +26551,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -26289,7 +26658,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-17",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -26342,7 +26711,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-09",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -26404,7 +26773,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -26458,7 +26827,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-06",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -26564,7 +26933,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -26725,7 +27094,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -26779,7 +27148,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-03",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -26885,7 +27254,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-21",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -26939,7 +27308,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-10",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -26993,7 +27362,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -27046,7 +27415,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -27153,7 +27522,59 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
+   "missing_since": "",
+   "flags": []
+  },
+  {
+   "uid": "fa184ee6158cb6c8",
+   "case_number": "RUPD 26-040801",
+   "agencies": [
+    "RUPD"
+   ],
+   "reported": {
+    "value": "2026-12-09T16:13:00",
+    "precision": "minute",
+    "raw": "12/9/26 16:13",
+    "ongoing": false,
+    "range_end": null
+   },
+   "occurred": {
+    "value": "2026-12-09T19:10:00",
+    "precision": "minute",
+    "raw": "12/9/26 19:10",
+    "ongoing": false,
+    "range_end": null
+   },
+   "reporting_lag_hours": -2.95,
+   "nature_raw": "Motor Vehicle Theft (Electric Scooter)",
+   "categories": [
+    "Motor vehicle theft"
+   ],
+   "reclassified_from": [],
+   "unclassified": [],
+   "unclassified_disposition": [],
+   "narrative": "Student reported to RUPD that their E-scooter was stolen.",
+   "campus": "Glassboro",
+   "campus_raw": "Glassboro",
+   "era": "drive-2026",
+   "location": "Outside of 223 W. High St. Apts.",
+   "disposition_raw": "Open/Active",
+   "disposition_flags": [
+    "open_active"
+   ],
+   "disposition_amended": false,
+   "month": "December 2026",
+   "month_key": "2026-12",
+   "school_year": "2026-27",
+   "occurred_month": "December 2026",
+   "occurred_month_key": "2026-12",
+   "occurred_school_year": "2026-27",
+   "occurred_excluded": null,
+   "status": "active",
+   "revision": 1,
+   "first_seen_by_archive": "2026-12-15",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -27206,7 +27627,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -27259,7 +27680,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-24",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -27367,7 +27788,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -27419,7 +27840,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-13",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -27530,7 +27951,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-11-15",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -27583,7 +28004,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-02",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -27635,7 +28056,7 @@
    "status": "active",
    "revision": 3,
    "first_seen_by_archive": "2026-10-29",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -27688,7 +28109,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-04",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -27740,7 +28161,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-30",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -27794,7 +28215,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-22",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -27847,7 +28268,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-31",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -27901,7 +28322,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -27953,7 +28374,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-12-11",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -28006,7 +28427,7 @@
    "status": "active",
    "revision": 1,
    "first_seen_by_archive": "2026-11-02",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   },
@@ -28112,7 +28533,7 @@
    "status": "active",
    "revision": 2,
    "first_seen_by_archive": "2026-10-01",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-15",
    "missing_since": "",
    "flags": []
   }
@@ -34703,6 +35124,70 @@
    "missing_since": "2026-12-10",
    "nature": "Littering",
    "observed_date": "2026-12-12"
+  },
+  {
+   "case_number": "RUPD 26-037535",
+   "change_type": "added",
+   "date_reported": "11/11/26 15:36",
+   "incident_uid": "17db2f8770b8dc94",
+   "nature": "Motor Vehicle Theft (Electric bike)",
+   "observed_date": "2026-12-15"
+  },
+  {
+   "case_number": "RUPD 26-040744",
+   "change_type": "added",
+   "date_reported": "12/8/26 7:17",
+   "incident_uid": "c5fb0afdbc1e00e1",
+   "nature": "Theft; Trespassing",
+   "observed_date": "2026-12-15"
+  },
+  {
+   "case_number": "RUPD 26-040791",
+   "change_type": "added",
+   "date_reported": "12/9/26 12:39",
+   "incident_uid": "282d3f2046068b63",
+   "nature": "Theft",
+   "observed_date": "2026-12-15"
+  },
+  {
+   "case_number": "RUPD 26-040801",
+   "change_type": "added",
+   "date_reported": "12/9/26 16:13",
+   "incident_uid": "fa184ee6158cb6c8",
+   "nature": "Motor Vehicle Theft (Electric Scooter)",
+   "observed_date": "2026-12-15"
+  },
+  {
+   "case_number": "RUPD 26-040953",
+   "change_type": "added",
+   "date_reported": "12/10/26 15:11",
+   "incident_uid": "5c08a82e9ea8a6a7",
+   "nature": "Motor Vehicle Theft (Electric Scooter)",
+   "observed_date": "2026-12-15"
+  },
+  {
+   "case_number": "RUPD 26-040985",
+   "change_type": "added",
+   "date_reported": "12/10/26 20:47",
+   "incident_uid": "6e4820b05b31a77e",
+   "nature": "Trespassing",
+   "observed_date": "2026-12-15"
+  },
+  {
+   "case_number": "CSA 90903",
+   "change_type": "added",
+   "date_reported": "12/10/26 22:35",
+   "incident_uid": "cfcd2fa7422e06b9",
+   "nature": "Providing alcohol to underage",
+   "observed_date": "2026-12-15"
+  },
+  {
+   "case_number": "RUPD 26-041007",
+   "change_type": "added",
+   "date_reported": "12/10/26 23:01",
+   "incident_uid": "4b95fdb1e2ccf8e7",
+   "nature": "Possession of open container of alcohol",
+   "observed_date": "2026-12-15"
   }
  ],
  "quality": {
@@ -35091,6 +35576,11 @@
     "uid": "ca23a5052b038a94",
     "case_number": "RUPD 26-029160",
     "hours": -0.05
+   },
+   {
+    "uid": "fa184ee6158cb6c8",
+    "case_number": "RUPD 26-040801",
+    "hours": -2.95
    }
   ]
  },
@@ -35098,23 +35588,23 @@
   "categories": [
    {
     "value": "Alcohol violation",
-    "count": 148
+    "count": 150
    },
    {
     "value": "Theft",
-    "count": 59
+    "count": 61
+   },
+   {
+    "value": "Motor vehicle theft",
+    "count": 39
+   },
+   {
+    "value": "Trespassing",
+    "count": 38
    },
    {
     "value": "Harassment",
     "count": 38
-   },
-   {
-    "value": "Trespassing",
-    "count": 36
-   },
-   {
-    "value": "Motor vehicle theft",
-    "count": 36
    },
    {
     "value": "Domestic violence",
@@ -35244,7 +35734,7 @@
   "school_years": [
    {
     "value": "2026-27",
-    "count": 473
+    "count": 481
    },
    {
     "value": "2025-26",
@@ -35254,7 +35744,7 @@
   "campuses": [
    {
     "value": "Glassboro",
-    "count": 501
+    "count": 509
    },
    {
     "value": "Rowan-Virtua SOM (Stratford)",
@@ -35276,7 +35766,7 @@
    },
    {
     "value": "November 2026",
-    "count": 92
+    "count": 93
    },
    {
     "value": "August 2026",
@@ -35284,7 +35774,7 @@
    },
    {
     "value": "December 2026",
-    "count": 34
+    "count": 41
    },
    {
     "value": "July 2026",
@@ -35349,6 +35839,10 @@
     "count": 6
    },
    {
+    "value": "Outside of Whitney Center",
+    "count": 6
+   },
+   {
     "value": "Rowan Blvd./ Victoria St.",
     "count": 6
    },
@@ -35369,7 +35863,7 @@
     "count": 5
    },
    {
-    "value": "Outside of Whitney Center",
+    "value": "Chamberlain Student Center",
     "count": 5
    },
    {
@@ -35405,7 +35899,7 @@
     "count": 4
    },
    {
-    "value": "Chamberlain Student Center",
+    "value": "Outside of Edgewood Park Apts.",
     "count": 4
    },
    {
@@ -35441,6 +35935,10 @@
     "count": 3
    },
    {
+    "value": "Wilson Hall",
+    "count": 3
+   },
+   {
     "value": "Lot B",
     "count": 3
    },
@@ -35450,10 +35948,6 @@
    },
    {
     "value": "N. Main St./E. New St.",
-    "count": 3
-   },
-   {
-    "value": "Outside of Edgewood Park Apts.",
     "count": 3
    },
    {
@@ -35501,10 +35995,6 @@
     "count": 2
    },
    {
-    "value": "Wilson Hall",
-    "count": 2
-   },
-   {
     "value": "Wilson Ave./ Carpenter St.",
     "count": 2
    },
@@ -35538,6 +36028,10 @@
    },
    {
     "value": "Whitney Ave.",
+    "count": 2
+   },
+   {
+    "value": "220 Rowan Blvd. Apts.",
     "count": 2
    },
    {
@@ -35677,6 +36171,10 @@
     "count": 1
    },
    {
+    "value": "Intermediate School",
+    "count": 1
+   },
+   {
     "value": "230 Victoria St. Apts./via phone",
     "count": 1
    },
@@ -35773,6 +36271,10 @@
     "count": 1
    },
    {
+    "value": "Outside of Discovery Hall",
+    "count": 1
+   },
+   {
     "value": "Near Gilbreth Parkway",
     "count": 1
    },
@@ -35782,10 +36284,6 @@
    },
    {
     "value": "Campus tennis courts",
-    "count": 1
-   },
-   {
-    "value": "220 Rowan Blvd. Apts.",
     "count": 1
    },
    {
@@ -36205,6 +36703,10 @@
     "count": 1
    },
    {
+    "value": "Outside of 223 W. High St. Apts.",
+    "count": 1
+   },
+   {
     "value": "Rowan Fitness Center",
     "count": 1
    },
@@ -36232,11 +36734,11 @@
   "disposition_flags": [
    {
     "value": "closed",
-    "count": 219
+    "count": 221
    },
    {
     "value": "summons_issued",
-    "count": 215
+    "count": 216
    },
    {
     "value": "glassboro_pd",
@@ -36248,15 +36750,15 @@
    },
    {
     "value": "open_active",
-    "count": 56
+    "count": 61
    },
    {
     "value": "referred_university",
-    "count": 49
+    "count": 50
    },
    {
     "value": "trespass_notice",
-    "count": 43
+    "count": 45
    },
    {
     "value": "rp_declined",
@@ -36264,7 +36766,7 @@
    },
    {
     "value": "not_reported_to_rupd",
-    "count": 30
+    "count": 31
    },
    {
     "value": "inactive",
@@ -36346,7 +36848,7 @@
   "agencies": [
    {
     "value": "RUPD",
-    "count": 303
+    "count": 310
    },
    {
     "value": "GPD",
@@ -36354,7 +36856,7 @@
    },
    {
     "value": "CSA",
-    "count": 84
+    "count": 85
    },
    {
     "value": "GEN",
@@ -36364,7 +36866,7 @@
   "statuses": [
    {
     "value": "active",
-    "count": 425
+    "count": 433
    },
    {
     "value": "source_removed",
@@ -36704,6 +37206,11 @@
   {
    "date": "2026-12-14",
    "summary": "+0 added, 0 amended, 0 missing, 0 withdrawn, 0 source-removed, 0 reappeared, 0 superseded",
+   "alarms": 1
+  },
+  {
+   "date": "2026-12-15",
+   "summary": "+8 added, 0 amended, 0 missing, 0 withdrawn, 0 source-removed, 0 reappeared, 0 superseded",
    "alarms": 1
   }
  ]

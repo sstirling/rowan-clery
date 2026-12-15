@@ -3055,3 +3055,11 @@
 {"case_number": "GPD 26-038865", "change_type": "missing", "confirmations": 2, "incident_uid": "d2fbc1cf4720018e", "missing_since": "2026-12-10", "observed_date": "2026-12-11"}
 {"case_number": "RUPD 26-037844", "change_type": "added", "date_reported": "11/15/26 3:36", "incident_uid": "fe0646fb25fcf6a9", "nature": "Possession of open container of alcohol in a vehicle", "observed_date": "2026-12-11"}
 {"case_number": "GPD 26-038865", "change_type": "withdrawn", "confirmations": 3, "date_reported": "12/1/26 11:12", "incident_uid": "d2fbc1cf4720018e", "last_known_disposition": "Glassboro Police Case; Subject issued summons", "missing_since": "2026-12-10", "nature": "Littering", "observed_date": "2026-12-12"}
+{"case_number": "RUPD 26-037535", "change_type": "added", "date_reported": "11/11/26 15:36", "incident_uid": "17db2f8770b8dc94", "nature": "Motor Vehicle Theft (Electric bike)", "observed_date": "2026-12-15"}
+{"case_number": "RUPD 26-040744", "change_type": "added", "date_reported": "12/8/26 7:17", "incident_uid": "c5fb0afdbc1e00e1", "nature": "Theft; Trespassing", "observed_date": "2026-12-15"}
+{"case_number": "RUPD 26-040791", "change_type": "added", "date_reported": "12/9/26 12:39", "incident_uid": "282d3f2046068b63", "nature": "Theft", "observed_date": "2026-12-15"}
+{"case_number": "RUPD 26-040801", "change_type": "added", "date_reported": "12/9/26 16:13", "incident_uid": "fa184ee6158cb6c8", "nature": "Motor Vehicle Theft (Electric Scooter)", "observed_date": "2026-12-15"}
+{"case_number": "RUPD 26-040953", "change_type": "added", "date_reported": "12/10/26 15:11", "incident_uid": "5c08a82e9ea8a6a7", "nature": "Motor Vehicle Theft (Electric Scooter)", "observed_date": "2026-12-15"}
+{"case_number": "RUPD 26-040985", "change_type": "added", "date_reported": "12/10/26 20:47", "incident_uid": "6e4820b05b31a77e", "nature": "Trespassing", "observed_date": "2026-12-15"}
+{"case_number": "CSA 90903", "change_type": "added", "date_reported": "12/10/26 22:35", "incident_uid": "cfcd2fa7422e06b9", "nature": "Providing alcohol to underage", "observed_date": "2026-12-15"}
+{"case_number": "RUPD 26-041007", "change_type": "added", "date_reported": "12/10/26 23:01", "incident_uid": "4b95fdb1e2ccf8e7", "nature": "Possession of open container of alcohol", "observed_date": "2026-12-15"}
