@@ -3080,3 +3080,5 @@
 {"case_number": "RUPD 26-041581", "change_type": "added", "date_reported": "12/15/26 0:30", "incident_uid": "6041adbb5ee4eaf2", "nature": "Obstruction", "observed_date": "2026-12-17"}
 {"case_number": "RUPD 26-041651", "change_type": "added", "date_reported": "12/15/26 14:45", "incident_uid": "d98f4ee3e3de5bc0", "nature": "Motor Vehicle Theft (Electric Scooter)", "observed_date": "2026-12-17"}
 {"case_number": "RUPD 26-041698/ CSA 91195", "change_type": "added", "date_reported": "12/15/26 23:34", "incident_uid": "e62683425a3afbe1", "nature": "Domestic Violence; Harassment", "observed_date": "2026-12-17"}
+{"change_type": "superseded_identity", "incident_uid": "2e9bc6a644675c60", "new_case_number": "RUPD 26-038632, 26-038748 CAD", "new_date_reported": "11/21/26 11:07", "observed_date": "2026-12-17", "old_case_number": "RUPD 26-038632, 26-038748", "old_date_reported": "11/21/26 11:07", "superseded_by": "d7f05af5f23acf66"}
+{"case_number": "RUPD 26-038632, 26-038748 CAD", "change_type": "added", "date_reported": "11/21/26 11:07", "incident_uid": "d7f05af5f23acf66", "nature": "Motor Vehicle Theft (Electric Scooter)", "observed_date": "2026-12-17"}

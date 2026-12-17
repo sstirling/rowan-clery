@@ -10,10 +10,10 @@
     "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts: 1 row(s) absent \u2014 advancing confirmation ladder"
   ],
   "counts": {
-    "total_archived": 547,
+    "total_archived": 548,
     "currently_published": 448,
     "no_longer_published": 85,
-    "superseded": 14,
+    "superseded": 15,
     "distinct_incidents": 533,
     "withdrawn": 6,
     "source_removed": 79

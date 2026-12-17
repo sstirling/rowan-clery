@@ -2,14 +2,14 @@
   "alarms": [
     "1TLdzJn6iUkTi7KIUYR7A1uH-_c6NLy8yqCn3Wc16mAE (June 2026 Daily Crime Log): absent for 67 runs — treating the source file as removed. Its rows are preserved in full."
   ],
-  "archive_rows": 2714,
+  "archive_rows": 2715,
   "date": "2026-12-17",
   "files": {
     "14LFgZwIAeQLjWSJBDkk2QNf1UI9vA0dsCB3ITSVtV2o": {
       "month": "November 2026",
       "name": "November 2026 Daily Crime Log",
       "rows": 92,
-      "sha256": "56cea7d91ba53b351bfbb79a0bc813e6c75e1b33d1047466fbfa7968692f28db",
+      "sha256": "fee982ae9846dc21898323649666099fe27e72c989123ab0bed7a08558bd6e36",
       "snapshot_written": true,
       "status": "ok"
     },
@@ -26,7 +26,7 @@
       "name": "December 2026 Daily Crime Log",
       "rows": 54,
       "sha256": "3ffc1a079f8d9b41219968c3c578e2ef36b6f8dbf295d5b9cc920c1d02e92789",
-      "snapshot_written": true,
+      "snapshot_written": false,
       "status": "ok"
     },
     "1TLdzJn6iUkTi7KIUYR7A1uH-_c6NLy8yqCn3Wc16mAE": {
@@ -49,23 +49,23 @@
     "status": "ok"
   },
   "merge": {
-    "added": 14,
-    "amended": 1,
+    "added": 1,
+    "amended": 0,
     "changed": true,
-    "missing": 1,
+    "missing": 0,
     "quarantined": [],
     "reappeared": 0,
     "relocated": 0,
     "source_removed": 0,
-    "superseded": 0,
-    "unchanged": 432,
+    "superseded": 1,
+    "unchanged": 446,
     "unfetched": [],
     "warnings": [
       "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts: 1 row(s) absent — advancing confirmation ladder"
     ],
     "withdrawn": 0
   },
-  "summary": "+14 added, 1 amended, 1 missing, 0 withdrawn, 0 source-removed, 0 reappeared, 0 superseded",
+  "summary": "+1 added, 0 amended, 0 missing, 0 withdrawn, 0 source-removed, 0 reappeared, 1 superseded",
   "warnings": [
     "1 pinned file(s) absent from the listing: ['1TLdzJn6iUkTi7KIUYR7A1uH-_c6NLy8yqCn3Wc16mAE']",
     "1Ms5gjJX_-vnA4wUaTW-z60Hd98guINjRU5R-e5n58Ts: 1 row(s) absent — advancing confirmation ladder"
