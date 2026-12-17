@@ -3064,3 +3064,19 @@
 {"case_number": "CSA 90903", "change_type": "added", "date_reported": "12/10/26 22:35", "incident_uid": "cfcd2fa7422e06b9", "nature": "Providing alcohol to underage", "observed_date": "2026-12-15"}
 {"case_number": "RUPD 26-041007", "change_type": "added", "date_reported": "12/10/26 23:01", "incident_uid": "4b95fdb1e2ccf8e7", "nature": "Possession of open container of alcohol", "observed_date": "2026-12-15"}
 {"case_number": "RUPD 26-041048", "change_type": "added", "date_reported": "12/11/26 3:17", "incident_uid": "a8cdc63999a1d7b4", "nature": "Defiant Trespassing", "observed_date": "2026-12-15"}
+{"case_number": "RUPD 26-036700", "change_type": "amended", "cosmetic": false, "field": "disposition_raw", "incident_uid": "1cca78e3f1ef77ef", "new": "Open/Active; Disposition updated/Inactive", "observed_date": "2026-12-17", "old": "Open/Active"}
+{"case_number": "CSA 90903", "change_type": "missing", "confirmations": 1, "incident_uid": "cfcd2fa7422e06b9", "missing_since": "2026-12-17", "observed_date": "2026-12-17"}
+{"case_number": "RUPD 26-040317", "change_type": "added", "date_reported": "12/5/26 22:47", "incident_uid": "9b18e3814ebe339b", "nature": "DWI; Possession of open container of alcohol in a vehicle", "observed_date": "2026-12-17"}
+{"case_number": "RUPD 26-040442", "change_type": "added", "date_reported": "12/6/26 23:10", "incident_uid": "9bc222cc0241d721", "nature": "Motor Vehicle Theft (Electric Scooter)", "observed_date": "2026-12-17"}
+{"case_number": "RUPD 26-041087/ CSA 91114", "change_type": "added", "date_reported": "12/11/26 10:50", "incident_uid": "717aa0878b281032", "nature": "Domestic Violence; Harassment", "observed_date": "2026-12-17"}
+{"case_number": "RUPD 26-041151", "change_type": "added", "date_reported": "12/11/26 22:38", "incident_uid": "e4f1e00ab17eb2e8", "nature": "Harassment; Stalking", "observed_date": "2026-12-17"}
+{"case_number": "RUPD 26-041194", "change_type": "added", "date_reported": "12/12/26 1:46", "incident_uid": "fd6fc3aeadd3ccea", "nature": "Public urination", "observed_date": "2026-12-17"}
+{"case_number": "RUPD 26-041203", "change_type": "added", "date_reported": "12/12/26 2:19", "incident_uid": "a675e2415a5624cb", "nature": "Possession of open container of alcohol in a vehicle", "observed_date": "2026-12-17"}
+{"case_number": "RUPD 26-041267", "change_type": "added", "date_reported": "12/12/26 12:03", "incident_uid": "935f897882ef3f80", "nature": "Theft", "observed_date": "2026-12-17"}
+{"case_number": "GEN 91005/ CSA 91025", "change_type": "added", "date_reported": "12/13/26 12:07", "incident_uid": "51cfee6b265161ad", "nature": "Sexual Assault-Rape", "observed_date": "2026-12-17"}
+{"case_number": "RUPD 26-041462", "change_type": "added", "date_reported": "12/13/26 22:06", "incident_uid": "c0504cc389756556", "nature": "Theft", "observed_date": "2026-12-17"}
+{"case_number": "RUPD 26-041503", "change_type": "added", "date_reported": "12/14/26 6:53", "incident_uid": "3af459f2386a2f15", "nature": "Motor Vehicle Theft (Electric Scooter)", "observed_date": "2026-12-17"}
+{"case_number": "RUPD 26-041550", "change_type": "added", "date_reported": "12/14/26 17:41", "incident_uid": "c7d33a7555af127f", "nature": "Motor Vehicle Theft (Electric Scooter)", "observed_date": "2026-12-17"}
+{"case_number": "RUPD 26-041581", "change_type": "added", "date_reported": "12/15/26 0:30", "incident_uid": "6041adbb5ee4eaf2", "nature": "Obstruction", "observed_date": "2026-12-17"}
+{"case_number": "RUPD 26-041651", "change_type": "added", "date_reported": "12/15/26 14:45", "incident_uid": "d98f4ee3e3de5bc0", "nature": "Motor Vehicle Theft (Electric Scooter)", "observed_date": "2026-12-17"}
+{"case_number": "RUPD 26-041698/ CSA 91195", "change_type": "added", "date_reported": "12/15/26 23:34", "incident_uid": "e62683425a3afbe1", "nature": "Domestic Violence; Harassment", "observed_date": "2026-12-17"}
