@@ -427,3 +427,14 @@ non-student issued trespass notice,outcome,trespass_notice,Affiliation belongs i
 # rp_referred_to_complaint. Left as it is pending review: changing it would move
 # pre-2026 rp_provided_resources counts.
 reporting party provided with resources and citizen's complaint info,outcome,rp_provided_resources|rp_referred_to_complaint,Two outcomes fused with "and" instead of a semicolon
+#
+# Added 2026-12-16. One token, from a December row (RUPD 26-041151, logged "Closed;
+# Reporting provided citizen's complaint info.; Addressed by University Department" on a
+# harassment/stalking report about repeated calls from a former roommate).
+#
+# The fifth spelling of the citizen's-complaint outcome, and the first with a word
+# simply MISSING: "party" is dropped. Every other row in the same December sheet writes
+# "Reporting party" or "Reporting parties", so this is a typo, not a new outcome.
+# fold_token normalizes case, whitespace and the trailing period but cannot restore a
+# dropped word, so the short form needs its own row.
+reporting provided citizen's complaint info,outcome,rp_referred_to_complaint,Fifth wording of the citizen's-complaint outcome; "party" dropped

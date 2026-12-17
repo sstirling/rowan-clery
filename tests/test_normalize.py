@@ -1371,3 +1371,40 @@ def test_the_token_that_broke_the_2026_12_05_run(category_map):
         assert normalize.categorize(token, category_map, strict=True)["categories"] == [
             "Drug offense"
         ], token
+
+
+def test_the_token_that_broke_the_2026_12_16_run(disposition_map):
+    """One Disposition token: the citizen's-complaint outcome with "party" dropped.
+
+    RUPD 26-041151, a December harassment/stalking report. The first token in this
+    family to be missing a WORD rather than differing in punctuation or number, so no
+    folding rule reaches it.
+    """
+    assert normalize.disposition_flags(
+        "Reporting provided citizen's complaint info.", disposition_map, strict=True
+    )["flags"] == ["rp_referred_to_complaint"]
+
+    # All five spellings of the citizen's-complaint outcome agree. Splitting them would
+    # undercount the one outcome that says a reporting party was routed to the
+    # complaint process rather than to a police charge.
+    for token in (
+        "Reporting party provided citizen's complaint info",
+        "Reporting parties provided citizen's complaint info",
+        "Reporting parties provided with citizens complaint info",
+        "Reporting parties provided with citizen's complaint info",
+        "Reporting provided citizen's complaint info.",
+    ):
+        assert normalize.disposition_flags(token, disposition_map, strict=True)[
+            "flags"
+        ] == ["rp_referred_to_complaint"], token
+
+    # The whole cell. No audit marker, so the closure, the referral and the university
+    # referral all stand together.
+    assert set(
+        normalize.disposition_flags(
+            "Closed; Reporting provided citizen's complaint info.; "
+            "Addressed by University Department",
+            disposition_map,
+            strict=True,
+        )["flags"]
+    ) == {"closed", "rp_referred_to_complaint", "referred_university"}

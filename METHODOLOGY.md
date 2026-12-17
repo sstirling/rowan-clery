@@ -380,10 +380,10 @@ identically.
 
 - **Offenses** are mapped token-by-token via `config/category_map.csv` — 295 distinct
   tokens across both publication eras, resolving to 44 canonical categories as of
-  2026-12-05. Expect both figures to climb: Rowan types these cells by hand, so new
+  2026-12-16. Expect both figures to climb: Rowan types these cells by hand, so new
   wordings arrive about monthly. An unmapped token **fails the build** rather than
   falling into a silent "Other" bucket. Dispositions work the same way through
-  `config/disposition_map.csv` (131 tokens → 31 outcome flags).
+  `config/disposition_map.csv` (132 tokens → 31 outcome flags).
 - **Token lookup ignores capitalisation and spacing.** Rowan types these cells by hand,
   so the same offense arrives as `Improper Behavior` one month and `Improper behavior`
   the next. Tokens are folded (whitespace collapsed, lowercased, trailing period
