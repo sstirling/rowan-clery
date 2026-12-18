@@ -3082,3 +3082,6 @@
 {"case_number": "RUPD 26-041698/ CSA 91195", "change_type": "added", "date_reported": "12/15/26 23:34", "incident_uid": "e62683425a3afbe1", "nature": "Domestic Violence; Harassment", "observed_date": "2026-12-17"}
 {"change_type": "superseded_identity", "incident_uid": "2e9bc6a644675c60", "new_case_number": "RUPD 26-038632, 26-038748 CAD", "new_date_reported": "11/21/26 11:07", "observed_date": "2026-12-17", "old_case_number": "RUPD 26-038632, 26-038748", "old_date_reported": "11/21/26 11:07", "superseded_by": "d7f05af5f23acf66"}
 {"case_number": "RUPD 26-038632, 26-038748 CAD", "change_type": "added", "date_reported": "11/21/26 11:07", "incident_uid": "d7f05af5f23acf66", "nature": "Motor Vehicle Theft (Electric Scooter)", "observed_date": "2026-12-17"}
+{"case_number": "CSA 90903", "change_type": "missing", "confirmations": 2, "incident_uid": "cfcd2fa7422e06b9", "missing_since": "2026-12-17", "observed_date": "2026-12-18"}
+{"case_number": "RUPD 26-041776", "change_type": "added", "date_reported": "12/16/26 15:36", "incident_uid": "9f4a3dbc997b3021", "nature": "Motor Vehicle Theft (Electric Bike)", "observed_date": "2026-12-18"}
+{"case_number": "RUPD 26-041781/ CSA 91289", "change_type": "added", "date_reported": "12/16/26 16:32", "incident_uid": "17bee33a66f05830", "nature": "Harassment; Stalking", "observed_date": "2026-12-18"}
