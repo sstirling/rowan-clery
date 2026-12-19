@@ -3085,3 +3085,4 @@
 {"case_number": "CSA 90903", "change_type": "missing", "confirmations": 2, "incident_uid": "cfcd2fa7422e06b9", "missing_since": "2026-12-17", "observed_date": "2026-12-18"}
 {"case_number": "RUPD 26-041776", "change_type": "added", "date_reported": "12/16/26 15:36", "incident_uid": "9f4a3dbc997b3021", "nature": "Motor Vehicle Theft (Electric Bike)", "observed_date": "2026-12-18"}
 {"case_number": "RUPD 26-041781/ CSA 91289", "change_type": "added", "date_reported": "12/16/26 16:32", "incident_uid": "17bee33a66f05830", "nature": "Harassment; Stalking", "observed_date": "2026-12-18"}
+{"case_number": "CSA 90903", "change_type": "withdrawn", "confirmations": 3, "date_reported": "12/10/26 22:35", "incident_uid": "cfcd2fa7422e06b9", "last_known_disposition": "Incident not reported to RUPD; Addressed by University Department", "missing_since": "2026-12-17", "nature": "Providing alcohol to underage", "observed_date": "2026-12-19"}
